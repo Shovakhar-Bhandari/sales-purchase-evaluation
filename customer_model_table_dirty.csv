@@ -1,0 +1,1119 @@
+Transaction_ID,Customer_ID,Timestamp,Product_Cat,Amount,Channel,Sex,Age,hour,time_slot,is_weekend,prev_slot,morning_history,total_history,morning_ratio
+TXN_0852,CUST_001,13/01/2023 12:27,Home,99.09,Online ,Female,54.0,12,Afternoon,0,Morning,1,1,1.0
+TXN_0032,CUST_001,21/01/2023 15:31,Electronics,23.94,Online,Female,54.0,15,Afternoon,1,Afternoon,1,2,0.5
+TXN_0993,CUST_001,7/02/2023 11:23,Grocery,85.81,In-Store,Female,54.0,11,Morning,0,Afternoon,1,3,0.333333333
+TXN_0540,CUST_001,10/02/2023 8:23,Clothing,171.88,Online,Female,54.0,8,Morning,0,Morning,2,4,0.5
+TXN_0237,CUST_001,17/02/2023 17:26,Home,167.75,Online,Female,54.0,17,Evening,0,Morning,3,5,0.6
+TXN_1098,CUST_001,22/03/2023 10:42,Electronics,124.53,Online,Female,54.0,10,Morning,0,Evening,3,6,0.5
+TXN_0834,CUST_001,1/04/2023 22:39,Clothing,92.3,In-Store,Female,54.0,22,Evening,1,Morning,4,7,0.571428571
+TXN_0172,CUST_001,5/05/2023 19:02,Electronics,166.39,Online,Female,54.0,19,Evening,0,Evening,4,8,0.5
+TXN_0274,CUST_001,17/05/2023 19:52,Grocery,81.96,Online,female,54.0,19,Evening,0,Evening,4,9,
+TXN_0700,CUST_001,25/05/2023 21:21,Electronics,214.07,Online,Female,54.0,21,Evening,0,Evening,4,10,0.4
+TXN_0464,CUST_001,8/06/2023 8:07,Electronics,127.68,Online,Female,54.0,8,Morning,0,Evening,4,11,0.363636364
+TXN_0476,CUST_002,10/01/2023 22:50,Clothing,120.08,Online,Female,30.0,22,Evening,0,Evening,0,1,0.0
+TXN_0876,CUST_002,13/01/2023 17:43,Grocery,139.82,Online,Female,30.0,17,Evening,0,Evening,0,2,0.0
+TXN_0136,CUST_002,20/01/2023 21:20,Grocery,165.88,Online,Female,30.0,21,Evening,0,Evening,0,3,0.0
+TXN_1189,CUST_002,24/01/2023 23:27,Electronics,198.86,Online,Female,30.0,23,Evening,0,Evening,0,4,0.0
+TXN_0533,CUST_002,27/01/2023 21:02,Electronics,129.2,Online,Female,30.0,21,Evening,0,Evening,0,5,0.0
+TXN_0604,CUST_002,31/01/2023 23:54,Clothing,110.47,Online,Female,,23,Evening,0,,0,6,0.0
+TXN_0897,CUST_002,28/03/2023 22:56,Grocery,215.16,Online,Female,30.0,22,Evening,0,Evening,0,7,0.0
+TXN_0750,CUST_002,18/04/2023 20:05,Clothing,221.43,Online,Female,30.0,20,Evening,0,Evening,0,8,0.0
+TXN_0573,CUST_002,23/04/2023 22:09,Clothing,184.35,Online,Female,30.0,22,Evening,1,Evening,0,9,0.0
+TXN_0637,CUST_002,21/05/2023 18:40,Clothing,109.85,Online,Female,30.0,18,Evening,1,Evening,0,10,0.0
+TXN_1095,CUST_002,27/05/2023 8:00,Electronics,151.14,Online,Female,30.0,8,Morning,1,Evening,0,11,0.0
+TXN_0277,CUST_002,23/06/2023 23:43,Home,45.53,Online,Female,30.0,23,Evening,0,Morning,1,12,0.083333333
+TXN_0278,CUST_003,1/01/2023 12:13,Electronics,18.23,Online ,Male,30.0,12,Afternoon,1,Afternoon,0,1,0.0
+TXN_0101,CUST_003,4/01/2023 13:29,Home,136.81,In-Store,Male,30.0,13,Afternoon,0,Afternoon ,0,2,0.0
+TXN_0919,CUST_003,21/01/2023 17:10,Home,127.28,In-Store,Male,30.0,17,Evening,1,Afternoon,0,3,0.0
+TXN_0519,CUST_003,2/02/2023 7:09,Home,224.77,In-Store,M,30.0,7,Morning,0,Evening,0,4,0.0
+TXN_0985,CUST_003,9/02/2023 22:07,Electronics,104.61,Online,Male,30.0,22,Evening,0,Morning,1,5,0.2
+TXN_0494,CUST_003,26/02/2023 14:41,Clothing,236.85,In-Store,Male,30.0,14,Afternoon,1,evening,1,6,0.166666667
+TXN_0663,CUST_003,27/03/2023 15:25,Clothing,230.11,In-Store,Male,30.0,15,Afternoon,0,Afternoon ,1,7,0.142857143
+TXN_0706,CUST_003,14/05/2023 19:47,Clothing,10.45,Online ,Male,30.0,19,Evening,1,Afternoon,1,8,0.125
+TXN_0847,CUST_003,29/05/2023 17:51,Clothing,121.16,Online,Male,30.0,17,Evening,0,Evening,1,9,0.111111111
+TXN_1158,CUST_003,2/06/2023 16:41,Home,167.05,Online,Male,30.0,16,Afternoon,0,Evening,1,10,0.1
+TXN_0759,CUST_003,5/06/2023 17:26,Grocery,70.18,Online,Male,30.0,17,Evening,0,Afternoon,1,11,0.090909091
+TXN_0932,CUST_003,18/06/2023 14:08,Home,214.66,Online,Male,30.0,14,Afternoon,1,Evening,1,12,0.083333333
+TXN_0831,CUST_003,18/06/2023 16:43,Clothing,242.93,Online,Male,30.0,16,Afternoon,1,Afternoon,1,13,0.076923077
+TXN_0227,CUST_004,23/02/2023 20:35,Grocery,,Online,Female,40.0,20,Evening,0,Evening,0,1,0.0
+TXN_0722,CUST_004,20/03/2023 16:58,Home,145.73,Online,Female,40.0,16,Afternoon,0,Evening,0,2,0.0
+TXN_0264,CUST_004,22/03/2023 22:52,Grocery,220.51,Online,Female,40.0,22,Evening,0,Afternoon,0,3,0.0
+TXN_0200,CUST_004,25/04/2023 20:54,Clothing,93.17,instore,Female,40.0,20,Evening,0,Evening,0,4,0.0
+TXN_0602,CUST_004,26/04/2023 20:58,Electronics,122.95,Online,Female,40.0,20,Evening,0,Evening,0,5,0.0
+TXN_0761,CUST_004,29/04/2023 11:50,Grocery,235.38,Online,Female,40.0,11,Morning,1,Evening,0,6,0.0
+TXN_0792,CUST_004,10/05/2023 23:27,Electronics,216.53,Online,Female,40.0,23,Evening,0,Morning,1,7,0.142857143
+TXN_0556,CUST_004,11/05/2023 23:59,Clothing,184.75,Online,Female,40.0,23,Evening,0,Evening,1,8,0.125
+TXN_1187,CUST_004,22/05/2023 23:08,Clothing,201.74,Online,Female,40.0,23,Evening,0,Evening,1,9,0.111111111
+TXN_0921,CUST_004,29/05/2023 9:34,Grocery,16.19,Online,Female,40.0,9,Morning,0,Evening,1,10,0.1
+TXN_0525,CUST_005,20/01/2023 12:23,Clothing,54.02,In-Store,Female,72.0,12,Afternoon,0,Afternoon,0,1,0.0
+TXN_0733,CUST_005,11/02/2023 7:00,Clothing,227.02,In-Store,Female,72.0,7,Morning,1,Afternoon,0,2,0.0
+TXN_0046,CUST_005,14/02/2023 10:37,Home,72.0,In-Store,Female,72.0,10,Morning,0, morning ,1,3,
+TXN_0190,CUST_005,16/02/2023 7:24,Home,59.96,In-Store, Female ,72.0,7,Morning,0,Morning,2,4,0.5
+TXN_0395,CUST_005,18/02/2023 11:45,Home,149.9,In-Store,Female,72.0,11,Morning,1,Morning,3,5,0.6
+TXN_0956,CUST_005,11/03/2023 8:18,Home,224.67,In-Store,F,72.0,8,Morning,1,Morning,4,6,0.666666667
+TXN_0865,CUST_005,22/03/2023 7:18,Grocery,75.01,In-Store,Female,72.0,7,Morning,0,Morning,5,7,0.714285714
+TXN_0045,CUST_005,11/04/2023 9:00,Clothing,161.12,In-Store,Female,72.0,9,Morning,0, morning ,6,8,0.75
+TXN_0772,CUST_005,21/04/2023 11:54,Electronics,240.87,In-Store, Female ,72.0,11,Morning,0,Morning,7,9,0.777777778
+TXN_0778,CUST_005,10/05/2023 15:05,Grocery,226.92,In-Store,Female,72.0,15, afternoon,0,Morning,8,10,0.8
+TXN_0524,CUST_005,25/05/2023 11:58,Clothing,190.87,In-Store,Female,72.0,11,Morning,0,Afternoon,8,11,0.727272727
+TXN_1056,CUST_005,28/05/2023 11:26,Grocery,109.41,instore,Female,72.0,11,Morning,1,Morning,9,12,0.75
+TXN_0728,CUST_005,18/06/2023 7:35,Electronics,10.37,In-Store,Female,72.0,7,Morning,1,Morning,10,13,0.769230769
+TXN_0263,CUST_005,29/06/2023 14:24,Home,17.25,In-Store,Female,72.0,14,Afternoon,0,Morning,11,14,0.785714286
+TXN_1118,CUST_006,17/01/2023 23:49,Home,236.5,Online,Female,73.0,23,Evening,0,Evening,0,1,0.0
+TXN_0819,CUST_006,23/04/2023 18:23,Grocery,179.74,Online,Female,73.0,18,Evening,1,Evening,0,2,0.0
+TXN_1068,CUST_006,30/04/2023 17:19,Home,197.45,In Store,Female,73.0,17,Evening,1,Evening,0,3,0.0
+TXN_0447,CUST_006,1/05/2023 13:22,Home,216.13,Online,Female,73.0,13,Afternoon,0,Evening,0,4,0.0
+TXN_0698,CUST_006,3/05/2023 22:53,Grocery,189.59,Online,Female,73.0,22,Evening,0,Afternoon,0,5,0.0
+TXN_1102,CUST_006,10/05/2023 14:10,Electronics,155.84,Online,female,73.0,14,Afternoon,0,Evening,0,6,0.0
+TXN_0675,CUST_006,15/05/2023 14:00,Electronics,42.44,Online,Female,73.0,14,Afternoon,0,Afternoon,0,7,0.0
+TXN_0764,CUST_006,15/05/2023 18:27,Grocery,184.68,Online,Female,73.0,18,Evening,0,Afternoon,0,8,
+TXN_0954,CUST_006,15/05/2023 19:40,Clothing,69.68,Online,Female,73.0,19,Evening,0,Evening,0,9,0.0
+TXN_0079,CUST_006,25/05/2023 21:33,Clothing,164.21,Online,female,73.0,21,Evening,0,Evening,0,10,0.0
+TXN_0530,CUST_006,11/06/2023 17:08,Clothing,166.52,Online,Female,73.0,17,Evening,1,Evening,0,11,0.0
+TXN_0801,CUST_006,20/06/2023 19:04,Electronics,14.17,Online,Female,5.0,19,Evening,0,Evening,0,12,0.0
+TXN_0299,CUST_006,21/06/2023 11:19,Electronics,173.21,In Store,Female,73.0,11,Morning,0,Evening,0,13,0.0
+TXN_0913,CUST_006,25/06/2023 23:21,Grocery,45.36,Online,Female,73.0,23,Evening,1,Morning,1,14,0.071428571
+TXN_0989,CUST_006,26/06/2023 23:48,Grocery,209.96,Online,Female,73.0,23,Evening,0,Evening,1,15,0.066666667
+TXN_0419,CUST_006,30/06/2023 17:51,Grocery,142.58,Online,Female,73.0,17,Evening,0,Evening,1,16,0.0625
+TXN_0829,CUST_006,30/06/2023 18:59,Home,46.05,Online,Female,73.0,18,Evening,0,Evening,1,17,0.058823529
+TXN_0815,CUST_007,2/02/2023 22:34,Clothing,37.67,In-Store,F,60.0,22,Evening,0,Evening,0,1,0.0
+TXN_0003,CUST_007,6/02/2023 7:25,Grocery,156.12,In-Store,Female,60.0,7,Morning,0,Evening,0,2,0.0
+TXN_1037,CUST_007,18/03/2023 15:13,Grocery,69.7,Online,Female,60.0,15,Afternoon,1,Morning,1,3,0.333333333
+TXN_1078,CUST_007,23/03/2023 7:00,Grocery,133.17,In-Store,Female,60.0,7,Morning,0,Afternoon,1,4,0.25
+TXN_0150,CUST_007,3/04/2023 14:26,Grocery,23.89,In-Store,Female,60.0,14,Afternoon,0,Morning,2,5,0.4
+TXN_0567,CUST_007,30/04/2023 15:49,Clothing,29.64,In-Store,Female,60.0,15,Afternoon,1,Afternoon ,2,6,0.333333333
+TXN_0484,CUST_007,30/05/2023 15:55,Grocery,179.42,Online,Female,60.0,15,Afternoon,0,Afternoon,2,7,0.285714286
+TXN_0702,CUST_007,8/06/2023 11:45,Grocery,206.11,In-Store,Female,60.0,11,Morning ,0,Afternoon,2,8,0.25
+TXN_1011,CUST_007,12/06/2023 18:01,Electronics,217.71, online,Female,60.0,18,Evening,0, morning ,3,9,0.333333333
+TXN_0871,CUST_008,13/01/2023 20:52,Electronics,128.01,Online,male,60.0,20,Evening,0,Evening,0,1,0.0
+TXN_0598,CUST_008,20/01/2023 23:52,Grocery,192.33,Online,Male,60.0,23,Evening,0,Evening,0,2,0.0
+TXN_0162,CUST_008,25/01/2023 23:28,Clothing,221.75,Online,Male,60.0,23,Evening,0,Evening,0,3,0.0
+TXN_0804,CUST_008,28/01/2023 22:30,Home,99.71,Online,Male,60.0,22,Evening,1,Evening,0,4,0.0
+TXN_0665,CUST_008,29/01/2023 17:43,Clothing,215.77,Online,Male,60.0,17,Evening,1,Evening,0,5,0.0
+TXN_0053,CUST_008,3/02/2023 20:59,Grocery,223.38,Online,Male,60.0,20,Evening,0,Evening,0,6,0.0
+TXN_0100,CUST_008,15/02/2023 8:58,Home,165.35,Online,Male,60.0,8,Morning,0,Evening,0,7,0.0
+TXN_0543,CUST_008,20/02/2023 19:03,Clothing,119.48,Online,Male,60.0,19,Evening,0, morning ,1,8,0.125
+TXN_0667,CUST_008,22/02/2023 19:25,Clothing,192.94,Online,Male,60.0,19,Evening,0,Evening,1,9,0.111111111
+TXN_0643,CUST_008,7/03/2023 8:05,Grocery,218.08,Online,Male,60.0,8,Morning,0,Evening,1,10,
+TXN_0164,CUST_008,30/03/2023 15:33,Home,212.95,Online,Male,60.0,15,Afternoon,0,Morning,2,11,0.181818182
+TXN_0490,CUST_008,15/04/2023 17:14,Home,219.3,Online,Male,60.0,17,Evening,1,Afternoon,2,12,0.166666667
+TXN_1004,CUST_008,10/05/2023 12:35,Grocery,34.03,Online,Male,60.0,12,Afternoon,0,Evening,2,13,0.153846154
+TXN_0650,CUST_008,20/05/2023 18:51,Home,141.86,Online,Male,60.0,18,Evening,1,Afternoon,2,14,0.142857143
+TXN_0109,CUST_009,8/02/2023 16:40,Clothing,99.3,In-Store,Female,49.0,16,Afternoon,0,Afternoon,0,1,0.0
+TXN_0518,CUST_009,7/03/2023 8:08,Electronics,34.78,In-Store,Female,49.0,8,Morning ,0,Afternoon,0,2,0.0
+TXN_0134,CUST_009,16/03/2023 11:46,Electronics,186.04,In-Store,Female,49.0,11,Morning,0,Morning,1,3,0.333333333
+TXN_0452,CUST_009,22/03/2023 11:01,Clothing,70.81,In-Store,Female,49.0,11,Morning,0,Morning,2,4,0.5
+TXN_0189,CUST_009,14/04/2023 8:05,Grocery,215.8,In-Store,Female,49.0,8,Morning,0,Morning,3,5,0.6
+TXN_0373,CUST_009,18/04/2023 8:08,Home,233.55,In-Store,Female,49.0,8,Morning,0,Morning,4,6,0.666666667
+TXN_0798,CUST_009,24/04/2023 12:29,Home,135.36,In-Store,Female,49.0,12,Afternoon,0,Morning,5,7,0.714285714
+TXN_0435,CUST_009,27/04/2023 11:44,Home,108.87,In-Store,Female,49.0,11,Morning ,0,Afternoon,5,8,0.625
+TXN_0991,CUST_009,9/05/2023 7:43,Home,229.42,In-Store,female,49.0,7,Morning,0,Morning,6,9,0.666666667
+TXN_0740,CUST_009,23/05/2023 18:41,Clothing,51.74,In-Store,Female,49.0,18,Evening,0,Morning,7,10,0.7
+TXN_0090,CUST_009,21/06/2023 10:06,Electronics,137.42,In-Store,Female,49.0,10,Morning,0,Evening,7,11,
+TXN_1089,CUST_009,22/06/2023 8:37,Clothing,71.57,In-Store,Female,49.0,8,Morning,0,Morning,8,12,0.666666667
+TXN_0588,CUST_010,8/01/2023 15:05,Home,189.01,In-Store,Female,18.0,15,Afternoon,1,Morning,1,1,1.0
+TXN_0014,CUST_010,6/02/2023 12:40,Home,79.83,In-Store,Female,18.0,12,Afternoon,0,Afternoon ,1,2,0.5
+TXN_0601,CUST_010,7/02/2023 8:03,Clothing,10.84,In Store,female,18.0,8,Morning,0,Afternoon,1,3,0.333333333
+TXN_1063,CUST_010,23/02/2023 8:59,Home,234.83,In-Store,Female,18.0,8,Morning,0,Morning,2,4,0.5
+TXN_0071,CUST_010,4/04/2023 10:33,Clothing,108.49,In-Store,Female,18.0,10,Morning,0,Morning,3,5,0.6
+TXN_0472,CUST_010,12/04/2023 8:50,Home,168.66,In-Store,Female,18.0,8,Morning,0,Morning,4,6,
+TXN_0256,CUST_010,25/04/2023 13:30,Electronics,226.93,In-Store,Female,18.0,13,Afternoon,0,Morning,5,7,0.714285714
+TXN_1017,CUST_010,25/04/2023 13:49,Grocery,67.08,In-Store,Female,18.0,13,Afternoon,0,Afternoon,5,8,0.625
+TXN_0236,CUST_010,29/04/2023 13:48,Electronics,133.27,In-Store,Female,18.0,13,Afternoon,1,Afternoon,5,9,0.555555556
+TXN_0139,CUST_010,17/05/2023 16:59,Grocery,122.6,In-Store,Female,18.0,16,Afternoon,0,Afternoon,5,10,0.5
+TXN_0894,CUST_010,22/05/2023 12:07,Electronics,177.94,In-Store,Female,18.0,12,Afternoon,0,Afternoon,5,11,0.454545455
+TXN_0087,CUST_010,26/06/2023 7:48,Clothing,92.77,In-Store,Female,18.0,7,Morning,0,Afternoon,5,12,0.416666667
+TXN_0636,CUST_010,26/06/2023 8:06,Clothing,69.16,In-Store,Female,18.0,8,Morning,0, morning ,6,13,0.461538462
+TXN_0042,CUST_010,26/06/2023 11:32,Clothing,50.3,In-Store,Female,18.0,11,Morning,0,Morning,7,14,0.5
+TXN_0692,CUST_010,28/06/2023 10:30,Electronics,12.09,In-Store,Female,18.0,10,Morning,0,Morning,8,15,0.533333333
+TXN_0011,CUST_011,4/01/2023 21:51,Grocery,210.26,Online,Male,53.0,21,Evening,0,Evening,0,1,0.0
+TXN_0850,CUST_011,26/01/2023 9:36,Clothing,43.48,Online,Male,53.0,9,Morning,0,Evening,0,2,0.0
+TXN_1053,CUST_011,16/02/2023 19:36,Clothing,101.1,Online,Male,53.0,19,Evening,0,Morning,1,3,0.333333333
+TXN_0867,CUST_011,17/02/2023 13:37,Grocery,146.87,Online,Male,53.0,13,Afternoon,0,Evening,1,4,0.25
+TXN_0074,CUST_011,3/03/2023 12:57,Clothing,42.7,Online,Male,53.0,12,Afternoon,0,Afternoon,1,5,0.2
+TXN_0255,CUST_011,8/03/2023 20:42,Home,35.93,Online,Male,53.0,20,Evening,0,Afternoon,1,6,0.166666667
+TXN_0358,CUST_011,29/03/2023 8:42,Home,16.83,Online,Male,53.0,8,Morning,0,evening,1,7,0.142857143
+TXN_0078,CUST_011,14/04/2023 22:33,Grocery,117.93,Online,Male,53.0,22,Evening,0,Morning,2,8,0.25
+TXN_0816,CUST_011,27/04/2023 19:05,Electronics,191.68,Online,Male,53.0,19,Evening,0,Evening,2,9,0.222222222
+TXN_0940,CUST_011,28/04/2023 23:01,Clothing,76.07,Online,Male,53.0,23,Evening,0,Evening,2,10,0.2
+TXN_1057,CUST_011,2/05/2023 18:50,Electronics,221.83,Online,Male,53.0,18,Evening,0,Evening,2,11,0.181818182
+TXN_0337,CUST_011,1/06/2023 21:33,Home,183.57,Online,Male,53.0,21,Evening,0,Evening,2,12,0.166666667
+TXN_0106,CUST_011,9/06/2023 12:25,Grocery,169.17,Online,Male,53.0,12, afternoon,0,Evening,2,13,0.153846154
+TXN_0317,CUST_011,25/06/2023 21:48,Electronics,131.55,Online,Male,53.0,21,Evening,1,Afternoon,2,14,0.142857143
+TXN_0165,CUST_012,8/01/2023 9:27,Electronics,29.28,Online,Female,66.0,9,Morning,1,Afternoon,0,1,0.0
+TXN_0898,CUST_012,28/01/2023 17:24,Home,160.22,Online,Female,,17,Evening,1,Morning,1,2,0.5
+TXN_1047,CUST_012,16/02/2023 18:02,Grocery,116.72,Online,Female,66.0,18,Evening,0,Evening,1,3,0.333333333
+TXN_0121,CUST_012,19/02/2023 21:47,Home,12.6,Online ,Female,66.0,21,Evening,1,Evening,1,4,0.25
+TXN_1164,CUST_012,26/02/2023 23:24,Electronics,188.25,Online,Female,66.0,23,Evening,1,evening,1,5,0.2
+TXN_0717,CUST_012,4/03/2023 18:54,Clothing,69.38,Online,Female,66.0,18,Evening,1,Evening,1,6,0.166666667
+TXN_1113,CUST_012,11/04/2023 22:47,Grocery,190.83,Online,Female,66.0,22,Evening,0,Evening,1,7,0.142857143
+TXN_0610,CUST_012,13/04/2023 18:10,Grocery,80.2,Online,Female,66.0,18,Evening,0,Evening,1,8,0.125
+TXN_1083,CUST_012,23/04/2023 17:13,Electronics,99.28,Online,Female,66.0,17,Evening,1,Evening,1,9,0.111111111
+TXN_0695,CUST_012,26/04/2023 18:19,Clothing,243.08,Online,Female,66.0,18,Evening,0,Evening,1,10,0.1
+TXN_0205,CUST_012,20/05/2023 8:41,Clothing,12.06,Online,Female,66.0,8,Morning,1,Evening,1,11,0.090909091
+TXN_0577,CUST_012,24/05/2023 19:21,Home,189.36,Online,Female,66.0,19,Evening,0,Morning,2,12,0.166666667
+TXN_0342,CUST_012,18/06/2023 22:42,Home,61.33,Online,Female,66.0,22,Evening,1,Evening,2,13,0.153846154
+TXN_0224,CUST_013,25/01/2023 18:38,Electronics,161.47,instore,Female,61.0,18,Evening,0,Morning,1,1,1.0
+TXN_0486,CUST_013,31/01/2023 20:21,Clothing,103.16,Online,Female,61.0,20,Evening,0,evening,1,2,0.5
+TXN_0392,CUST_013,3/02/2023 20:39,Grocery,87.3,Online,female,61.0,20,Evening,0,Evening,1,3,0.333333333
+TXN_1185,CUST_013,1/03/2023 12:51,Home,178.52,Online,Female,61.0,12,Afternoon,0,Evening,1,4,0.25
+TXN_0624,CUST_013,20/03/2023 21:39,Grocery,182.55,Online,Female,61.0,21,Evening,0,Afternoon,1,5,0.2
+TXN_0111,CUST_013,14/05/2023 19:16,Electronics,118.65,Online,Female,61.0,19,Evening,1,Evening,1,6,0.166666667
+TXN_0680,CUST_013,16/05/2023 18:17,Home,26.29,Online,Female,61.0,18,Evening,0,Evening,1,7,0.142857143
+TXN_0725,CUST_013,21/05/2023 15:41,Clothing,44.45,In Store,Female,61.0,15,Afternoon,1,,1,8,0.125
+TXN_0388,CUST_013,7/06/2023 22:20,Grocery,201.85,Online,Female,61.0,22,Evening,0,Afternoon,1,9,0.111111111
+TXN_0688,CUST_013,10/06/2023 22:09,Electronics,172.65,instore,Female,61.0,22,Evening,1,Evening,1,10,0.1
+TXN_0882,CUST_013,11/06/2023 17:36,Electronics,82.0,Online,Female,61.0,17,Evening,1,Evening,1,11,0.090909091
+TXN_0254,CUST_014,12/01/2023 8:58,Clothing,191.53,In-Store, Male,44.0,8,Morning,0,Morning,1,1,1.0
+TXN_0376,CUST_014,14/01/2023 10:15,Clothing,149.94,In-Store,Male,44.0,10,Morning,1,Morning,2,2,
+TXN_0387,CUST_014,8/02/2023 14:46,Home,249.0,In-Store, Male,44.0,14,Afternoon,0,Morning,3,3,1.0
+TXN_0201,CUST_014,14/02/2023 8:00,Home,143.89,In-Store,Male,44.0,8,Morning,0,Afternoon,3,4,0.75
+TXN_0928,CUST_014,23/02/2023 7:43,Electronics,160.99,In-Store,Male,44.0,7,Morning,0,Morning,4,5,0.8
+TXN_0779,CUST_014,28/02/2023 11:10,Grocery,68.2,In-Store,Male,44.0,11,Morning,0, morning ,5,6,0.833333333
+TXN_0620,CUST_014,5/03/2023 10:49,Grocery,22.03,In-Store,Male,44.0,10,Morning,1,Morning,6,7,0.857142857
+TXN_0423,CUST_014,22/03/2023 14:30,Electronics,41.97,In-Store,Male,44.0,14,Afternoon,0, morning ,7,8,0.875
+TXN_0627,CUST_014,26/03/2023 16:04,Grocery,113.61,In-Store,Male,44.0,16,Afternoon,1,Afternoon,7,9,0.777777778
+TXN_0996,CUST_014,28/03/2023 8:11,Home,191.07,In-Store,Male,44.0,8,Morning,0,Afternoon,7,10,0.7
+TXN_1005,CUST_014,14/05/2023 9:11,Clothing,121.14,In-Store,Male,44.0,9,Morning,1, morning ,8,11,0.727272727
+TXN_1115,CUST_014,26/05/2023 8:29,Electronics,22.41,In-Store,Male,44.0,8,Morning,0,Morning,9,12,0.75
+TXN_0455,CUST_014,29/05/2023 10:21,Home,150.67,In-Store,Male,44.0,10,Morning,0,Morning,10,13,0.769230769
+TXN_0763,CUST_014,15/06/2023 9:38,Home,55.96,In-Store,Male,44.0,9,Morning,0,Morning,11,14,0.785714286
+TXN_0696,CUST_014,21/06/2023 7:18,Home,18.44,In-Store,Male,44.0,7,Morning,0,Morning,12,15,0.8
+TXN_0546,CUST_014,30/06/2023 10:04,Home,164.25,In Store,Male,44.0,10,Morning,0,Morning,13,16,0.8125
+TXN_0147,CUST_015,26/01/2023 12:34,Grocery,90.09,Online,Male,49.0,12,Afternoon,0,Evening,0,1,0.0
+TXN_0500,CUST_015,20/02/2023 21:56,Electronics,21.18,Online,Male,49.0,21,Evening,0,Afternoon,0,2,0.0
+TXN_1155,CUST_015,9/04/2023 15:50,Home,142.16,Online,Male,49.0,15,Afternoon,1,Evening,0,3,0.0
+TXN_0208,CUST_015,17/04/2023 17:41,Grocery,60.37, online,Male,49.0,17,Evening,0,Afternoon,0,4,0.0
+TXN_0023,CUST_015,20/04/2023 8:26,Home,150.05,Online,Male,49.0,8,Morning,0,Evening,0,5,0.0
+TXN_1200,CUST_015,1/05/2023 21:36,Grocery,116.03,Online,Male,49.0,21,Evening,0,Morning,1,6,0.166666667
+TXN_1070,CUST_015,1/05/2023 22:59,Electronics,221.95,Online,Male,49.0,22,Evening,0,Evening,1,7,0.142857143
+TXN_0458,CUST_015,19/05/2023 13:19,Grocery,97.49,Online,Male,49.0,13,Afternoon,0,Evening,1,8,0.125
+TXN_0734,CUST_015,24/05/2023 18:05,Home,145.28,Online,Male,49.0,18,Evening,0,Afternoon,1,9,0.111111111
+TXN_0498,CUST_015,27/05/2023 11:27,Electronics,207.37,Online,Male,49.0,11,Morning,1,Evening,1,10,0.1
+TXN_0115,CUST_015,24/06/2023 8:22,Electronics,150.06,Online,Male,49.0,8,Morning,1,Morning,2,11,0.181818182
+TXN_0008,CUST_016,2/02/2023 17:45,Clothing,169.5,Online,Female,49.0,17,Evening,0,Evening,0,1,0.0
+TXN_0217,CUST_016,17/02/2023 20:09,Clothing,207.19,In-Store,Female,49.0,20,Evening,0,Evening,0,2,0.0
+TXN_1105,CUST_016,24/02/2023 12:26,Electronics,103.38,Online,Female,49.0,12,Afternoon,0,Evening,0,3,0.0
+TXN_0629,CUST_016,2/03/2023 21:14,Clothing,113.62,In-Store,Female,,21,Evening,0,Afternoon,0,4,0.0
+TXN_0211,CUST_016,13/03/2023 15:57,Clothing,140.39,Online,Female,49.0,15,Afternoon,0,Evening,0,5,0.0
+TXN_0713,CUST_016,12/05/2023 22:32,Clothing,152.79,Online,Female,49.0,22,Evening,0,Afternoon,0,6,0.0
+TXN_0116,CUST_016,4/06/2023 19:32,Electronics,205.02,In-Store,Female,49.0,19,Evening,1,Evening,0,7,0.0
+TXN_0325,CUST_016,7/06/2023 14:36,Grocery,103.26,In-Store,Female,49.0,14, afternoon,0,Evening,0,8,0.0
+TXN_0511,CUST_016,11/06/2023 20:09,Clothing,,Online,Female,49.0,20,Evening,1,Afternoon,0,9,0.0
+TXN_0054,CUST_017,16/01/2023 17:54,Clothing,49.55,Online,female,18.0,17,Evening,0,Evening,0,1,0.0
+TXN_0586,CUST_017,8/02/2023 17:37,Home,125.77,Online,Female,18.0,17,Evening,0,Evening,0,2,0.0
+TXN_0033,CUST_017,4/03/2023 22:56,Home,103.47,Online,Female,18.0,22,Evening,1,Evening,0,3,0.0
+TXN_0860,CUST_017,18/04/2023 22:01,Clothing,141.99,Online,Female,18.0,22,Evening,0,Evening,0,4,0.0
+TXN_0199,CUST_017,27/04/2023 9:03,Home,108.71,Online,Female,18.0,9,Morning,0,Evening,0,5,0.0
+TXN_0506,CUST_017,16/05/2023 16:43,Home,129.86, online,Female,18.0,16,Afternoon,0,Morning,1,6,0.166666667
+TXN_0715,CUST_017,19/05/2023 17:45,Grocery,137.88,Online,Female,18.0,17,Evening,0,Afternoon,1,7,0.142857143
+TXN_0089,CUST_017,22/05/2023 22:32,Electronics,88.75, online,Female,18.0,22,Evening,0,,1,8,0.125
+TXN_1181,CUST_018,14/02/2023 9:14,Grocery,92.18,Online,male,38.0,9,Morning,0,Evening,0,1,0.0
+TXN_0179,CUST_018,22/02/2023 22:09,Electronics,176.37,Online,Male,38.0,22,Evening,0,Morning,1,2,0.5
+TXN_0244,CUST_018,11/03/2023 21:28,Clothing,160.36,Online,Male,38.0,21,Evening,1,Evening,1,3,0.333333333
+TXN_0845,CUST_018,16/03/2023 22:26,Clothing,188.43,Online,Male,38.0,22,Evening,0,Evening,1,4,
+TXN_1051,CUST_018,7/04/2023 22:48,Electronics,93.35,Online,Male,38.0,22,Evening,0,Evening,1,5,0.2
+TXN_0732,CUST_018,16/05/2023 20:08,Clothing,90.58,Online,Male,38.0,20,Evening,0,Evening,1,6,0.166666667
+TXN_0202,CUST_018,10/06/2023 17:37,Grocery,63.53,Online ,Male,38.0,17,Evening,1,Evening,1,7,0.142857143
+TXN_1192,CUST_019,18/03/2023 9:24,Electronics,98.47,Online,Male,53.0,9,Morning ,1,Evening,0,1,0.0
+TXN_0568,CUST_019,15/04/2023 8:07,Electronics,249.98,Online,Male,53.0,8,Morning,1,Morning,1,2,0.5
+TXN_0196,CUST_019,27/04/2023 22:45,Grocery,23.06,Online,Male,53.0,22,Evening,0,Morning,2,3,0.666666667
+TXN_0977,CUST_019,6/05/2023 21:03,Electronics,48.2,Online,Male,53.0,21,Evening,1,Evening,2,4,
+TXN_0949,CUST_019,11/05/2023 14:00,Grocery,118.8,Online,Male,53.0,14, afternoon,0,Evening,2,5,0.4
+TXN_1128,CUST_019,15/05/2023 14:05,Home,239.44,Online,Male,53.0,14,Afternoon,0,Afternoon,2,6,0.333333333
+TXN_0676,CUST_019,20/05/2023 16:35,Clothing,68.78,Online,Male,53.0,16,Afternoon,1,Afternoon,2,7,0.285714286
+TXN_0168,CUST_019,24/05/2023 15:05,Grocery,60.29,Online,Male,53.0,15,Afternoon,0,Afternoon,2,8,0.25
+TXN_0904,CUST_019,23/06/2023 19:26,Home,187.43,Online,Male,53.0,19,Evening,0,Afternoon,2,9,0.222222222
+TXN_1060,CUST_020,11/01/2023 17:41,Home,23.13,Online,Female,66.0,17,Evening,0,Afternoon,0,1,0.0
+TXN_0421,CUST_020,17/01/2023 14:10,Electronics,177.67,In-Store,Female,66.0,14, afternoon,0,evening,0,2,0.0
+TXN_0503,CUST_020,18/01/2023 10:12,Electronics,224.42,Online,Female,66.0,10,Morning,0,Afternoon,0,3,0.0
+TXN_1081,CUST_020,25/01/2023 12:59,Home,242.3,In-Store,Female,66.0,12, afternoon,0,Morning,1,4,0.25
+TXN_0668,CUST_020,3/04/2023 22:55,Electronics,166.52,In-Store,Female,66.0,22,Evening,0,Afternoon,1,5,0.2
+TXN_0407,CUST_020,5/04/2023 8:43,Home,35.52,Online,Female,66.0,8,Morning,0,Evening,1,6,0.166666667
+TXN_0746,CUST_020,2/05/2023 19:31,Grocery,199.69,Online, Female ,66.0,19,Evening,0,Morning,2,7,0.285714286
+TXN_0714,CUST_020,10/05/2023 13:29,Electronics,168.63,instore,Female,66.0,13,Afternoon,0,Evening,2,8,0.25
+TXN_0252,CUST_020,24/05/2023 15:42,Electronics,37.85,Online,Female,66.0,15,Afternoon,0,Afternoon,2,9,0.222222222
+TXN_0587,CUST_020,20/06/2023 13:30,Clothing,77.38,In-Store,Female,66.0,13,Afternoon,0,Afternoon,2,10,0.2
+TXN_0474,CUST_020,23/06/2023 18:12,Grocery,81.92,In-Store,Female,66.0,18,Evening,0,Afternoon,2,11,0.181818182
+TXN_0318,CUST_021,24/02/2023 17:22,Home,214.02,Online,Female,38.0,17,Evening,0,Evening,0,1,0.0
+TXN_0275,CUST_021,15/03/2023 19:27,Electronics,25.44,Online, Female ,38.0,19,Evening,0,Evening,0,2,0.0
+TXN_0077,CUST_021,29/03/2023 21:28,Grocery,196.99,Online,Female,38.0,21,Evening,0,,0,3,0.0
+TXN_0564,CUST_021,1/04/2023 20:20,Home,220.2,Online,Female,38.0,20,Evening,1,Evening,0,4,0.0
+TXN_0285,CUST_021,3/04/2023 18:38,Clothing,,Online,Female,38.0,18,Evening,0,Evening,0,5,0.0
+TXN_0752,CUST_021,11/04/2023 20:53,Grocery,49.18,Online,Female,38.0,20,Evening,0,Evening,0,6,0.0
+TXN_0403,CUST_021,20/04/2023 19:10,Electronics,116.2,Online,Female,38.0,19,Evening,0,Evening,0,7,0.0
+TXN_0670,CUST_021,24/04/2023 18:44,Grocery,96.61,Online,Female,38.0,18,Evening,0,Evening,0,8,0.0
+TXN_0351,CUST_021,15/05/2023 10:15,Home,138.73,Online,Female,38.0,10,Morning,0,Evening,0,9,0.0
+TXN_0262,CUST_021,28/05/2023 10:24,Grocery,222.69,Online,Female,38.0,10,Morning,1, morning ,1,10,0.1
+TXN_0272,CUST_021,17/06/2023 11:35,Clothing,141.32,Online,Female,38.0,11,Morning,1,Morning,2,11,0.181818182
+TXN_1087,CUST_022,28/01/2023 7:11,Clothing,154.65,In-Store,Male,41.0,7,Morning,1,Morning,1,1,1.0
+TXN_0529,CUST_022,7/02/2023 11:39,Electronics,36.79,In-Store,Male,41.0,11,Morning,0,Morning,2,2,1.0
+TXN_0619,CUST_022,19/02/2023 18:46,Electronics,188.82,In-Store,Male,41.0,18,Evening,1,Morning,3,3,1.0
+TXN_0015,CUST_022,7/03/2023 7:18,Electronics,218.14,In-Store,Male,41.0,7,Morning,0,Evening,3,4,0.75
+TXN_0333,CUST_022,15/03/2023 9:42,Clothing,187.23,In-Store,Male,41.0,9,Morning,0,Morning,4,5,0.8
+TXN_1093,CUST_022,19/03/2023 11:01,Clothing,72.54,In-Store,Male,41.0,11,Morning,1, morning ,5,6,0.833333333
+TXN_1106,CUST_022,1/05/2023 9:28,Electronics,190.35,In-Store,Male,41.0,9,Morning,0,Morning,6,7,0.857142857
+TXN_0240,CUST_022,10/06/2023 11:57,Home,211.04,In-Store,Male,41.0,11,Morning,1,Morning,7,8,0.875
+TXN_0138,CUST_023,18/02/2023 17:05,Electronics,194.85,Online,Female,51.0,17,Evening,1,Evening,0,1,0.0
+TXN_0094,CUST_023,23/02/2023 20:35,Electronics,31.37,Online,Female,51.0,20,Evening,0,Evening,0,2,0.0
+TXN_0232,CUST_023,5/03/2023 11:14,Home,164.94,Online,Female,51.0,11,Morning,1,Evening,0,3,0.0
+TXN_1032,CUST_023,10/03/2023 19:08,Clothing,221.84,Online,Female,51.0,19,Evening,0,Morning,1,4,0.25
+TXN_0365,CUST_023,16/03/2023 22:00,Home,28.09,instore,Female,51.0,22,Evening,0,evening,1,5,0.2
+TXN_0527,CUST_023,7/04/2023 15:23,Clothing,107.45,Online,Female,51.0,15,Afternoon,0,Evening,1,6,0.166666667
+TXN_0323,CUST_023,28/05/2023 19:22,Home,29.84,Online,Female,51.0,19,Evening,1,Afternoon,1,7,0.142857143
+TXN_1159,CUST_023,3/06/2023 18:29,Home,123.99,Online,Female,51.0,18,Evening,1,Evening,1,8,0.125
+TXN_0964,CUST_023,4/06/2023 14:49,Electronics,194.34,Online,Female,51.0,14,Afternoon,1,Evening,1,9,0.111111111
+TXN_0248,CUST_023,18/06/2023 23:28,Grocery,120.01,Online,Female,51.0,23,Evening,1,Afternoon,1,10,0.1
+TXN_1172,CUST_023,23/06/2023 17:23,Clothing,163.84,Online,Female,51.0,17,Evening,0,Evening,1,11,0.090909091
+TXN_0377,CUST_023,28/06/2023 19:12,Clothing,30.47,Online,Female,51.0,19,Evening,0,Evening,1,12,0.083333333
+TXN_1168,CUST_024,26/02/2023 20:58,Electronics,130.74,In-Store,Female,52.0,20,Evening,1,Morning,1,1,1.0
+TXN_0709,CUST_024,23/03/2023 22:46,Electronics,195.69,Online,Female,52.0,22,Evening,0,Evening,1,2,0.5
+TXN_0686,CUST_024,27/03/2023 7:00,Electronics,154.33,instore,Female,52.0,7,Morning,0,Evening,1,3,0.333333333
+TXN_1160,CUST_024,28/04/2023 20:29,Grocery,182.93, online,Female,52.0,20,Evening,0,Morning,2,4,0.5
+TXN_0884,CUST_024,2/05/2023 17:02,Grocery,70.52,Online,Female,52.0,17,Evening,0,Evening,2,5,0.4
+TXN_0181,CUST_024,3/06/2023 14:38,Clothing,85.7,In-Store,Female,52.0,14,Afternoon,1,evening,2,6,0.333333333
+TXN_0531,CUST_024,5/06/2023 12:42,Electronics,202.17,In-Store,Female,52.0,12,Afternoon,0,Afternoon,2,7,0.285714286
+TXN_0639,CUST_025,12/01/2023 15:53,Electronics,21.59,In-Store,Male,59.0,15,Afternoon,0,Morning,1,1,1.0
+TXN_0775,CUST_025,22/01/2023 11:11,Home,232.69,In-Store,Male,59.0,11,Morning,1,Afternoon,1,2,0.5
+TXN_0334,CUST_025,17/02/2023 11:45,Clothing,165.92,In-Store,Male,59.0,11,Morning,0,Morning,2,3,0.666666667
+TXN_0866,CUST_025,21/02/2023 8:58,Grocery,37.75,In-Store,Male,59.0,8,Morning,0,Morning,3,4,0.75
+TXN_0113,CUST_025,17/03/2023 8:34,Electronics,205.41,In-Store,Male,59.0,8,Morning,0,Morning,4,5,0.8
+TXN_0451,CUST_025,21/03/2023 8:42,Electronics,231.11,In-Store,Male,59.0,8,Morning,0,Morning,5,6,0.833333333
+TXN_0846,CUST_025,25/03/2023 8:07,Clothing,126.29,In-Store,Male,59.0,8,Morning,1,Morning,6,7,0.857142857
+TXN_0768,CUST_025,1/04/2023 11:57,Home,40.26,In-Store,Male,59.0,11,Morning ,1,Morning,7,8,0.875
+TXN_1076,CUST_025,2/04/2023 7:23,Clothing,81.75,In-Store,Male,59.0,7,Morning,1,Morning,8,9,
+TXN_0281,CUST_025,16/04/2023 13:03,Home,165.19,In-Store,Male,59.0,13,Afternoon,1,Morning,9,10,0.9
+TXN_0608,CUST_025,17/04/2023 9:00,Electronics,214.4,In-Store,Male,59.0,9,Morning,0,Afternoon,9,11,0.818181818
+TXN_1038,CUST_025,27/04/2023 10:45,Grocery,115.14,In-Store,Male,59.0,10,Morning,0,Morning,10,12,0.833333333
+TXN_0521,CUST_025,28/05/2023 10:11,Home,90.79,In-Store,Male,59.0,10,Morning,1,Morning,11,13,0.846153846
+TXN_1142,CUST_025,6/06/2023 10:08,Home,34.79,In-Store,Male,59.0,10,Morning,0,Morning,12,14,0.857142857
+TXN_0332,CUST_025,7/06/2023 17:03,Grocery,195.36,In-Store,Male,59.0,17,Evening,0,Morning,13,15,0.866666667
+TXN_1157,CUST_025,18/06/2023 11:46,Electronics,195.72,In-Store,Male,59.0,11,Morning,1,evening,13,16,0.8125
+TXN_0841,CUST_026,1/03/2023 19:12,Electronics,115.99,In-Store,Female,40.0,19,Evening,0,Afternoon,0,1,0.0
+TXN_0456,CUST_026,4/03/2023 14:30,Clothing,212.61,Online,Female,40.0,14,Afternoon,1,Evening,0,2,0.0
+TXN_1175,CUST_026,19/03/2023 15:08,Grocery,63.83,Online ,Female,40.0,15,Afternoon,1,Afternoon,0,3,0.0
+TXN_0909,CUST_026,21/03/2023 14:19,Home,219.52,Online,Female,40.0,14,Afternoon,0,Afternoon,0,4,0.0
+TXN_1167,CUST_026,26/03/2023 18:39,Home,156.7,In-Store,Female,40.0,18,Evening,1,Afternoon,0,5,0.0
+TXN_0117,CUST_026,6/05/2023 20:33,Grocery,85.0,In-Store,Female,40.0,20,Evening,1,Evening,0,6,0.0
+TXN_0157,CUST_026,26/05/2023 21:40,Electronics,156.02,Online,Female,40.0,21,Evening,0,Evening,0,7,0.0
+TXN_0268,CUST_026,12/06/2023 14:23,Home,46.05,In-Store,Female,40.0,14,Afternoon,0,Evening,0,8,0.0
+TXN_0971,CUST_026,18/06/2023 22:54,Electronics,234.43,In-Store,female,40.0,22,Evening,1,Afternoon,0,9,0.0
+TXN_0933,CUST_026,28/06/2023 18:50,Home,113.52,Online,Female,,18,Evening,0,Evening,0,10,0.0
+TXN_0327,CUST_027,14/01/2023 10:52,Clothing,146.51,In-Store,Male,71.0,10,Morning,1,Morning,1,1,1.0
+TXN_0945,CUST_027,19/01/2023 11:37,Clothing,127.57,In-Store,Male,71.0,11,Morning,0,Morning,2,2,1.0
+TXN_1137,CUST_027,24/01/2023 7:12,Clothing,224.91,In-Store,Male,71.0,7,Morning,0,Morning,3,3,1.0
+TXN_0984,CUST_027,25/01/2023 8:15,Home,63.76,In-Store,Male,71.0,8,Morning,0, morning ,4,4,1.0
+TXN_0795,CUST_027,12/02/2023 10:30,Clothing,36.04,In-Store,Male,71.0,10,Morning,1,Morning,5,5,1.0
+TXN_0218,CUST_027,1/03/2023 13:09,Clothing,245.46,In-Store,Male,71.0,13,Afternoon,0,Morning,6,6,1.0
+TXN_0230,CUST_027,13/04/2023 7:35,Clothing,116.05,In-Store,Male,71.0,7,Morning,0,Afternoon,6,7,0.857142857
+TXN_0718,CUST_027,18/04/2023 7:51,Grocery,221.51,In-Store,Male,71.0,7,Morning,0,Morning,7,8,0.875
+TXN_1042,CUST_027,22/04/2023 10:14,Clothing,245.0,In-Store,Male,71.0,10,Morning,1,Morning,8,9,0.888888889
+TXN_0689,CUST_027,21/05/2023 9:03,Grocery,212.49,In-Store,Male,71.0,9,Morning,1,Morning,9,10,0.9
+TXN_0537,CUST_027,1/06/2023 11:54,Electronics,216.55,Online ,Male,71.0,11,Morning,0,Morning,10,11,0.909090909
+TXN_0108,CUST_027,24/06/2023 14:21,Grocery,187.65,In-Store,Male,71.0,14,Afternoon,1,Morning,11,12,0.916666667
+TXN_0024,CUST_028,3/01/2023 9:40,Home,206.19,In-Store,Female,73.0,9,Morning,0,Afternoon,0,1,0.0
+TXN_0378,CUST_028,6/01/2023 11:13,Home,64.57,In-Store,Female,73.0,11,Morning ,0,Morning,1,2,0.5
+TXN_0258,CUST_028,25/02/2023 9:09,Clothing,234.03,In-Store,Female,,9,Morning,1,Morning,2,3,0.666666667
+TXN_0591,CUST_028,25/02/2023 9:41,Clothing,209.21,In-Store,Female,73.0,9,Morning,1,Morning,3,4,0.75
+TXN_1021,CUST_028,9/03/2023 11:59,Grocery,209.96,In-Store,Female,73.0,11,Morning,0,Morning,4,5,0.8
+TXN_1013,CUST_028,15/03/2023 11:10,Grocery,225.71,In-Store,Female,73.0,11,Morning,0,Morning,5,6,0.833333333
+TXN_1086,CUST_028,31/03/2023 12:39,Clothing,124.04,In-Store,female,73.0,12,Afternoon,0,Morning,6,7,0.857142857
+TXN_0992,CUST_028,10/04/2023 11:34,Clothing,179.32,In-Store,Female,73.0,11,Morning,0,Afternoon,6,8,0.75
+TXN_0755,CUST_028,17/05/2023 8:43,Clothing,219.78,In-Store,Female,73.0,8,Morning,0, morning ,7,9,0.777777778
+TXN_0496,CUST_028,21/05/2023 12:03,Grocery,159.35,In-Store,Female,73.0,12,Afternoon,1,Morning,8,10,0.8
+TXN_0063,CUST_028,19/06/2023 10:19,Home,50.55,In-Store,female,73.0,10,Morning,0,Afternoon,8,11,0.727272727
+TXN_1067,CUST_028,26/06/2023 11:09,Grocery,220.72,instore,Female,73.0,11,Morning,0,Morning,9,12,0.75
+TXN_0837,CUST_029,15/01/2023 11:25,Grocery,,In-Store,Male,31.0,11,Morning,1,Afternoon,0,1,0.0
+TXN_0370,CUST_029,25/01/2023 10:59,Clothing,140.87,In-Store,Male,31.0,10,Morning,0,Morning,1,2,0.5
+TXN_0983,CUST_029,29/01/2023 7:52,Grocery,163.21,In-Store,Male,31.0,7,Morning,1,Morning,2,3,0.666666667
+TXN_0553,CUST_029,6/04/2023 7:37,Home,48.65,In-Store,Male,31.0,7,Morning,0,Morning,3,4,0.75
+TXN_1073,CUST_029,9/04/2023 11:33,Home,209.24,In-Store,Male,31.0,11,Morning,1,Morning,4,5,0.8
+TXN_0084,CUST_029,10/04/2023 10:01,Home,40.05,In-Store,Male,31.0,10,Morning,0,Morning,5,6,0.833333333
+TXN_0509,CUST_029,20/04/2023 7:01,Electronics,201.07,In-Store,Male,99.0,7,Morning,0,Morning,6,7,0.857142857
+TXN_1054,CUST_029,21/04/2023 8:44,Clothing,196.58,In-Store,Male,31.0,8,Morning,0,Morning,7,8,0.875
+TXN_0265,CUST_029,3/05/2023 10:18,Home,118.34,In-Store,Male,31.0,10,Morning,0,Morning,8,9,0.888888889
+TXN_0070,CUST_029,3/06/2023 11:03,Grocery,48.63,In-Store,Male,31.0,11,Morning,1,Morning,9,10,0.9
+TXN_0760,CUST_029,10/06/2023 9:33,Home,226.03,In-Store,Male,31.0,9,Morning,1,Morning,10,11,0.909090909
+TXN_0040,CUST_030,27/01/2023 13:24,Electronics,108.45,In-Store,Female,60.0,13,Afternoon,0,Morning,1,1,1.0
+TXN_0677,CUST_030,1/02/2023 9:45,Grocery,212.64,Online ,Female,60.0,9,Morning,0,Afternoon,1,2,0.5
+TXN_0379,CUST_030,1/02/2023 11:22,Grocery,113.13,In-Store,Female,60.0,11,Morning,0,Morning,2,3,0.666666667
+TXN_0563,CUST_030,4/02/2023 9:37,Clothing,232.53,In-Store,Female,60.0,9,Morning,1,Morning,3,4,0.75
+TXN_1127,CUST_030,7/02/2023 18:32,Clothing,210.72,In-Store,Female,60.0,18,Evening,0,Morning,4,5,0.8
+TXN_1193,CUST_030,10/02/2023 18:21,Electronics,245.28,In-Store,Female,60.0,18,Evening,0,Evening,4,6,0.666666667
+TXN_0408,CUST_030,13/02/2023 11:03,Home,128.65,In-Store,F,60.0,11,Morning,0,Evening,4,7,0.571428571
+TXN_0720,CUST_030,24/02/2023 16:41,Clothing,198.23,In-Store,Female,60.0,16,Afternoon,0,Morning,5,8,0.625
+TXN_0487,CUST_030,8/03/2023 17:32,Home,192.48,In-Store,Female,60.0,17,Evening,0,Afternoon,5,9,0.555555556
+TXN_0418,CUST_030,23/04/2023 10:51,Clothing,244.09,In-Store,Female,60.0,10,Morning,1,Evening,5,10,0.5
+TXN_0017,CUST_030,17/06/2023 14:48,Home,177.18,In-Store,Female,60.0,14,Afternoon,1,Morning,6,11,0.545454545
+TXN_0958,CUST_030,29/06/2023 15:50,Electronics,208.12,instore,Female,60.0,15,Afternoon,0,Afternoon,6,12,0.5
+TXN_0198,CUST_031,15/02/2023 20:00,Clothing,168.08,Online,Female,70.0,20,Evening,0,Evening,0,1,0.0
+TXN_1170,CUST_031,14/03/2023 18:05,Grocery,217.2,Online,Female,70.0,18,Evening,0,Evening,0,2,0.0
+TXN_0724,CUST_031,1/04/2023 22:25,Grocery,95.0, online,Female,70.0,22,Evening,1,Evening,0,3,0.0
+TXN_0917,CUST_031,4/04/2023 18:04,Electronics,53.6,Online,Female,70.0,18,Evening,0,Evening,0,4,0.0
+TXN_1091,CUST_031,21/04/2023 20:10,Electronics,148.13,Online,Female,70.0,20,Evening,0,,0,5,0.0
+TXN_0010,CUST_031,27/05/2023 9:57,Grocery,191.87,Online,Female,70.0,9,Morning,1,Evening,0,6,0.0
+TXN_0214,CUST_031,1/06/2023 22:19,Home,195.28,Online, Female ,70.0,22,Evening,0,Morning,1,7,0.142857143
+TXN_0145,CUST_031,11/06/2023 20:18,Clothing,70.08,Online,Female,70.0,20,Evening,1,Evening,1,8,0.125
+TXN_0304,CUST_031,26/06/2023 19:06,Grocery,75.91,Online,Female,70.0,19,Evening,0,Evening,1,9,0.111111111
+TXN_1048,CUST_032,18/01/2023 17:23,Grocery,39.09,In-Store,Female,53.0,17,Evening,0,Morning,1,1,1.0
+TXN_0291,CUST_032,27/01/2023 11:02,Home,26.97,In-Store,Female,53.0,11,Morning,0,Evening,1,2,0.5
+TXN_0924,CUST_032,5/03/2023 11:52,Grocery,40.99,In-Store,Female,53.0,11,Morning,1,Morning,2,3,0.666666667
+TXN_0009,CUST_032,6/03/2023 9:45,Grocery,24.22,In-Store,Female,53.0,9,Morning,0,Morning,3,4,0.75
+TXN_0341,CUST_032,11/03/2023 9:52,Clothing,18.16,In-Store,Female,53.0,9,Morning,1,Morning,4,5,0.8
+TXN_0565,CUST_032,23/03/2023 7:01,Electronics,151.13,In-Store,Female,,7,Morning,0,Morning,5,6,0.833333333
+TXN_1071,CUST_032,29/03/2023 9:36,Electronics,30.74,In-Store,Female,,9,Morning,0,Morning,6,7,0.857142857
+TXN_0425,CUST_032,1/04/2023 7:13,Grocery,34.03,In-Store,Female,53.0,7,Morning,1,Morning,7,8,0.875
+TXN_0360,CUST_032,25/05/2023 7:12,Electronics,157.09,In-Store,Female,53.0,7,Morning,0,Morning,8,9,0.888888889
+TXN_0653,CUST_032,31/05/2023 9:36,Clothing,240.25,In-Store,F,53.0,9,Morning,0,Morning,9,10,0.9
+TXN_0038,CUST_032,24/06/2023 9:13,Clothing,95.3,In-Store,Female,53.0,9,Morning,1,Morning,10,11,0.909090909
+TXN_1131,CUST_032,24/06/2023 14:26,Home,91.15,In-Store,Female,53.0,14,Afternoon,1,Morning,11,12,0.916666667
+TXN_0612,CUST_033,15/01/2023 10:35,Electronics,147.07,In-Store,M,54.0,10,Morning,1,Morning,1,1,1.0
+TXN_0167,CUST_033,23/01/2023 10:58,Electronics,102.85,In-Store,Male,54.0,10,Morning,0, morning ,2,2,1.0
+TXN_0979,CUST_033,25/01/2023 8:29,Clothing,31.93,In-Store,Male,54.0,8,Morning,0,Morning,3,3,1.0
+TXN_0004,CUST_033,14/02/2023 9:21,Grocery,160.33,In-Store,Male,54.0,9,Morning,0,Morning,4,4,1.0
+TXN_0072,CUST_033,22/02/2023 15:07,Home,227.6,In-Store,Male,54.0,15,Afternoon,0, morning ,5,5,1.0
+TXN_1014,CUST_033,7/03/2023 15:03,Grocery,200.83,In-Store,Male,54.0,15,Afternoon,0,Afternoon,5,6,0.833333333
+TXN_0409,CUST_033,10/03/2023 18:37,Grocery,151.0,In-Store,Male,54.0,18,Evening,0,Afternoon,5,7,0.714285714
+TXN_1199,CUST_033,31/03/2023 11:07,Grocery,103.08,instore,Male,54.0,11,Morning ,0,Evening,5,8,0.625
+TXN_0848,CUST_033,14/04/2023 10:39,Electronics,113.02,In-Store,Male,54.0,10,Morning,0,Morning,6,9,0.666666667
+TXN_1140,CUST_033,26/04/2023 13:30,Electronics,48.11,In-Store,Male,54.0,13,Afternoon,0,Morning,7,10,0.7
+TXN_1104,CUST_033,16/05/2023 8:36,Clothing,166.14,In-Store,Male,54.0,8,Morning,0,Afternoon,7,11,0.636363636
+TXN_0331,CUST_034,5/01/2023 16:32,Electronics,94.27,In-Store,Female,72.0,16,Afternoon,0,Morning,1,1,1.0
+TXN_0893,CUST_034,10/01/2023 13:27,Grocery,130.53,In-Store,Female,72.0,13,Afternoon,0,Afternoon,1,2,0.5
+TXN_1178,CUST_034,24/01/2023 10:19,Electronics,108.18,In-Store,Female,72.0,10,Morning,0,Afternoon,1,3,0.333333333
+TXN_1016,CUST_034,26/01/2023 7:05,Grocery,167.59, online,female,72.0,7,Morning,0,Morning,2,4,0.5
+TXN_0363,CUST_034,3/02/2023 8:37,Home,230.51,instore,Female,72.0,8,Morning,0,Morning,3,5,0.6
+TXN_0437,CUST_034,17/02/2023 9:47,Grocery,139.84,In-Store,Female,72.0,9,Morning,0,Morning,4,6,0.666666667
+TXN_0863,CUST_034,30/03/2023 10:01,Grocery,44.24,In-Store,Female,72.0,10,Morning,0,Morning,5,7,0.714285714
+TXN_0723,CUST_034,3/04/2023 11:47,Grocery,192.15,In-Store,Female,72.0,11,Morning,0,Morning,6,8,0.75
+TXN_0128,CUST_034,9/05/2023 10:40,Grocery,104.83,In-Store,Female,72.0,10,Morning,0, morning ,7,9,0.777777778
+TXN_0385,CUST_034,13/05/2023 10:05,Electronics,187.4,In-Store,Female,72.0,10,Morning,1,Morning,8,10,0.8
+TXN_0216,CUST_034,6/06/2023 14:13,Electronics,51.98,In-Store, Female ,72.0,14,Afternoon,0,Morning,9,11,0.818181818
+TXN_0638,CUST_034,8/06/2023 15:35,Electronics,142.37,In Store,Female,72.0,15,Afternoon,0,Afternoon,9,12,0.75
+TXN_0953,CUST_034,20/06/2023 8:42,Clothing,239.29,In-Store,Female,72.0,8,Morning,0,Afternoon,9,13,0.692307692
+TXN_0824,CUST_035,23/01/2023 16:09,Home,82.37, online,Male,67.0,16,Afternoon,0,Morning,1,1,1.0
+TXN_0171,CUST_035,2/03/2023 16:28,Clothing,21.37,In-Store,Male,67.0,16,Afternoon,0,Afternoon,1,2,0.5
+TXN_0298,CUST_035,2/03/2023 19:43,Electronics,126.41,Online ,Male,67.0,19,Evening,0,Afternoon,1,3,0.333333333
+TXN_0249,CUST_035,14/03/2023 11:04,Home,139.56,Online,Male,67.0,11,Morning,0,Evening,1,4,0.25
+TXN_0607,CUST_035,8/04/2023 22:21,Home,114.46,Online,Male,67.0,22,Evening,1,Morning,2,5,0.4
+TXN_0644,CUST_035,19/04/2023 10:47,Electronics,158.67,Online,Male,67.0,10,Morning,0,evening,2,6,0.333333333
+TXN_0742,CUST_035,10/05/2023 15:26,Home,13.0,In-Store,Male,67.0,15,Afternoon,0,Morning,3,7,0.428571429
+TXN_0651,CUST_035,16/05/2023 11:56,Home,33.05,In-Store,Male,67.0,11,Morning,0,Afternoon,3,8,0.375
+TXN_1112,CUST_035,22/05/2023 12:15,Clothing,53.04,In-Store,Male,67.0,12,Afternoon,0,Morning,4,9,0.444444444
+TXN_1169,CUST_036,6/02/2023 17:52,Grocery,28.58,Online,Female,51.0,17,Evening,0,Afternoon,0,1,0.0
+TXN_0348,CUST_036,13/02/2023 17:32,Clothing,78.44,Online,F,51.0,17,Evening,0,Evening,0,2,0.0
+TXN_0970,CUST_036,20/02/2023 10:11,Grocery,139.47,In-Store,Female,51.0,10,Morning,0,Evening,0,3,0.0
+TXN_1135,CUST_036,30/03/2023 14:25,Grocery,174.97,Online,Female,51.0,14,Afternoon,0,Morning,1,4,0.25
+TXN_0812,CUST_036,21/04/2023 11:15,Home,198.44,In-Store,Female,51.0,11,Morning,0,Afternoon,1,5,0.2
+TXN_0044,CUST_036,24/04/2023 10:16,Home,102.81,In-Store,Female,51.0,10,Morning,0,Morning,2,6,0.333333333
+TXN_0314,CUST_036,30/04/2023 22:27,Grocery,98.31,Online,Female,51.0,22,Evening,1,Morning,3,7,0.428571429
+TXN_0548,CUST_036,7/05/2023 10:32,Electronics,225.53,Online,Female,51.0,10,Morning,1,Evening,3,8,0.375
+TXN_0998,CUST_036,4/06/2023 17:41,Clothing,134.44,Online ,Female,51.0,17,Evening,1,Morning,4,9,0.444444444
+TXN_0980,CUST_036,11/06/2023 16:43,Electronics,77.9,In-Store,Female,51.0,16,Afternoon,1,Evening,4,10,0.4
+TXN_0219,CUST_036,30/06/2023 8:49,Home,160.31,Online,Female,51.0,8,Morning,0,Afternoon,4,11,0.363636364
+TXN_0783,CUST_037,10/01/2023 11:42,Home,36.91,In-Store,Male,65.0,11,Morning,0,Morning,1,1,1.0
+TXN_0743,CUST_037,5/03/2023 9:57,Clothing,15.49,In-Store,Male,65.0,9,Morning,1,Morning,2,2,1.0
+TXN_0765,CUST_037,19/03/2023 10:03,Home,188.27,In-Store,Male,65.0,10,Morning,1,Morning,3,3,1.0
+TXN_1000,CUST_037,20/03/2023 14:42,Home,46.27,In-Store,Male,65.0,14,Afternoon,0,Morning,4,4,1.0
+TXN_1079,CUST_037,31/03/2023 10:39,Home,33.5,In-Store,Male,65.0,10,Morning,0,Afternoon,4,5,0.8
+TXN_0628,CUST_037,19/04/2023 18:52,Clothing,188.11,In-Store,Male,65.0,18,Evening,0,,5,6,0.833333333
+TXN_0534,CUST_037,17/05/2023 12:52,Clothing,169.3,In-Store,Male,65.0,12,Afternoon,0,Evening,5,7,0.714285714
+TXN_0083,CUST_037,19/05/2023 9:12,Electronics,206.45,In-Store,Male,65.0,9,Morning,0,Afternoon,5,8,0.625
+TXN_0735,CUST_037,22/05/2023 8:30,Grocery,213.7,In-Store,Male,65.0,8,Morning,0,Morning,6,9,0.666666667
+TXN_0868,CUST_037,28/05/2023 10:15,Electronics,10.8,In-Store,Male,65.0,10,Morning ,1,Morning,7,10,0.7
+TXN_0427,CUST_037,10/06/2023 11:20,Electronics,61.57,In-Store,Male,65.0,11,Morning,1,Morning,8,11,0.727272727
+TXN_0982,CUST_037,16/06/2023 7:14,Electronics,108.46,In-Store,Male,65.0,7,Morning,0,Morning,9,12,0.75
+TXN_1145,CUST_037,22/06/2023 7:59,Grocery,110.8,In-Store,Male,65.0,7,Morning,0,Morning,10,13,0.769230769
+TXN_1077,CUST_037,29/06/2023 9:32,Grocery,225.42,In-Store,Male,65.0,9,Morning,0,Morning,11,14,0.785714286
+TXN_0611,CUST_038,25/01/2023 15:39,Clothing,188.18,In-Store,Male,24.0,15,Afternoon,0,Morning,1,1,1.0
+TXN_0523,CUST_038,31/01/2023 16:24,Clothing,12.09,Online,Male,24.0,16,Afternoon,0,Afternoon,1,2,0.5
+TXN_1107,CUST_038,3/04/2023 13:32,Electronics,68.18,Online,Male,24.0,13,Afternoon,0,Afternoon,1,3,0.333333333
+TXN_0678,CUST_038,11/04/2023 8:03,Grocery,53.62,Online,M,24.0,8,Morning ,0,Afternoon,1,4,0.25
+TXN_0594,CUST_038,17/04/2023 16:24,Home,141.4,Online, Male,24.0,16,Afternoon,0,Morning,2,5,0.4
+TXN_0726,CUST_038,1/05/2023 21:23,Clothing,223.69,In-Store,Male,24.0,21,Evening,0,Afternoon,2,6,0.333333333
+TXN_0380,CUST_038,23/05/2023 19:47,Grocery,32.23,In-Store,Male,24.0,19,Evening,0,Evening,2,7,0.285714286
+TXN_0048,CUST_038,28/05/2023 7:45,Home,45.95,In-Store,Male,24.0,7,Morning,1,Evening,2,8,0.25
+TXN_0424,CUST_038,1/06/2023 19:24,Home,248.14,Online,Male,24.0,19,Evening,0,Morning,3,9,0.333333333
+TXN_0450,CUST_038,23/06/2023 21:34,Electronics,180.34,In-Store,Male,24.0,21,Evening,0,Evening,3,10,0.3
+TXN_1097,CUST_039,15/01/2023 15:48,Home,55.2,Online,Female,62.0,15,Afternoon,1,Evening,0,1,0.0
+TXN_0595,CUST_039,3/02/2023 20:38,Electronics,79.17,Online,Female,62.0,20,Evening,0,Afternoon,0,2,0.0
+TXN_0110,CUST_039,9/03/2023 16:30,Electronics,19.93,Online,Female,62.0,16,Afternoon,0,Evening,0,3,0.0
+TXN_0914,CUST_039,12/03/2023 20:59,Grocery,52.25,Online,Female,62.0,20,Evening,1,Afternoon,0,4,0.0
+TXN_0483,CUST_039,12/04/2023 22:59,Grocery,204.29,Online,Female,62.0,22,Evening,0,Evening,0,5,0.0
+TXN_0492,CUST_039,15/04/2023 21:32,Grocery,179.91,Online,Female,62.0,21,Evening,1,Evening,0,6,0.0
+TXN_0655,CUST_039,22/04/2023 22:49,Home,119.36,Online,Female,62.0,22,Evening,1,Evening,0,7,0.0
+TXN_0646,CUST_039,24/05/2023 22:51,Home,186.23,Online,Female,62.0,22,Evening,0,Evening,0,8,0.0
+TXN_0417,CUST_039,10/06/2023 17:25,Electronics,164.71,Online,Female,62.0,17,Evening,1,Evening,0,9,0.0
+TXN_1015,CUST_039,15/06/2023 22:02,Clothing,16.32,Online,Female,62.0,22,Evening,0,Evening,0,10,0.0
+TXN_0413,CUST_039,28/06/2023 20:51,Electronics,176.5,Online,Female,62.0,20,Evening,0,,0,11,0.0
+TXN_1195,CUST_040,11/02/2023 22:33,Home,224.24,Online,Female,54.0,22,Evening,1,Evening,0,1,0.0
+TXN_1154,CUST_040,24/02/2023 22:55,Grocery,140.76,Online,Female,54.0,22,Evening,0,Evening,0,2,0.0
+TXN_0497,CUST_040,2/03/2023 21:48,Clothing,152.51,Online,female,54.0,21,Evening,0,Evening,0,3,
+TXN_0959,CUST_040,14/03/2023 21:43,Electronics,92.99,Online,Female,54.0,21,Evening,0,Evening,0,4,0.0
+TXN_0769,CUST_040,15/03/2023 20:42,Home,231.33,Online,Female,54.0,20,Evening,0,Evening,0,5,0.0
+TXN_0152,CUST_040,22/03/2023 15:47,Grocery,51.37,Online,Female,54.0,15,Afternoon,0,Evening,0,6,0.0
+TXN_0069,CUST_040,28/03/2023 11:46,Clothing,,Online,Female,54.0,11,Morning,0,Afternoon ,0,7,0.0
+TXN_0597,CUST_040,9/04/2023 18:27,Grocery,104.43,Online,Female,54.0,18,Evening,1,Morning,1,8,0.125
+TXN_0374,CUST_040,9/04/2023 23:05,Electronics,223.21,Online, Female ,54.0,23,Evening,1,Evening,1,9,0.111111111
+TXN_0169,CUST_040,12/04/2023 18:48,Clothing,234.02,Online,Female,54.0,18,Evening,0,Evening,1,10,0.1
+TXN_0808,CUST_040,23/04/2023 20:48,Home,63.12,Online,Female,54.0,20,Evening,1,Evening,1,11,0.090909091
+TXN_1119,CUST_040,29/04/2023 20:33,Clothing,245.89,Online,Female,54.0,20,Evening,1,Evening,1,12,0.083333333
+TXN_0489,CUST_040,5/05/2023 13:22,Home,153.86,Online,Female,54.0,13,Afternoon,0,Evening,1,13,0.076923077
+TXN_0034,CUST_040,15/05/2023 9:08,Clothing,218.06,Online,Female,54.0,9,Morning,0,Afternoon,1,14,0.071428571
+TXN_1121,CUST_040,21/05/2023 18:33,Home,152.33,Online,Female,54.0,18,Evening,1,Morning,2,15,0.133333333
+TXN_0022,CUST_040,23/05/2023 21:00,Home,155.6,instore,Female,54.0,21,Evening,0,Evening,2,16,0.125
+TXN_0007,CUST_040,24/05/2023 23:20,Home,134.99,Online,Female,54.0,23,Evening,0,Evening,2,17,0.117647059
+TXN_0161,CUST_040,13/06/2023 18:39,Grocery,176.1,Online,Female,54.0,18,Evening,0,Evening,2,18,0.111111111
+TXN_0155,CUST_041,9/02/2023 10:41,Clothing,36.36,In-Store,male,26.0,10,Morning,0,Evening,0,1,0.0
+TXN_0918,CUST_041,2/03/2023 9:35,Clothing,10.41,In-Store,Male,26.0,9,Morning,0,Morning,1,2,0.5
+TXN_0901,CUST_041,19/03/2023 10:08,Home,201.79,In-Store,Male,26.0,10,Morning,1,,2,3,0.666666667
+TXN_0965,CUST_041,24/03/2023 10:24,Clothing,112.88,In-Store,Male,,10,Morning,0,Morning,3,4,0.75
+TXN_0468,CUST_041,18/04/2023 7:58,Home,151.18,In-Store,M,26.0,7,Morning ,0, morning ,4,5,0.8
+TXN_1110,CUST_041,20/04/2023 7:54,Home,95.56,In-Store,Male,26.0,7,Morning,0,Morning,5,6,0.833333333
+TXN_0431,CUST_041,23/04/2023 10:25,Grocery,126.08,In-Store,Male,26.0,10,Morning,1,Morning,6,7,0.857142857
+TXN_0603,CUST_041,26/04/2023 10:57,Grocery,117.37,In-Store,Male,26.0,10,Morning,0,Morning,7,8,0.875
+TXN_0575,CUST_041,1/05/2023 11:44,Grocery,248.27,In-Store,Male,,11,Morning,0,Morning,8,9,0.888888889
+TXN_0041,CUST_041,29/05/2023 7:12,Grocery,178.18,In-Store,Male,26.0,7,Morning,0,Morning,9,10,0.9
+TXN_0532,CUST_041,6/06/2023 9:37,Grocery,209.87,In-Store,Male,26.0,9,Morning,0,Morning,10,11,0.909090909
+TXN_0889,CUST_041,9/06/2023 10:28,Grocery,139.79,In-Store,Male,26.0,10,Morning,0,Morning,11,12,
+TXN_0671,CUST_041,10/06/2023 8:57,Clothing,120.53,In-Store,Male,26.0,8,Morning,1,Morning,12,13,0.923076923
+TXN_0781,CUST_041,19/06/2023 8:04,Home,98.29,In-Store,Male,26.0,8,Morning,0,Morning,13,14,0.928571429
+TXN_0137,CUST_042,12/02/2023 8:14,Clothing,64.95,instore,Male,22.0,8,Morning,1,Evening,0,1,0.0
+TXN_0104,CUST_042,1/03/2023 22:20,Home,92.98,Online,Male,22.0,22,Evening,0,Morning,1,2,0.5
+TXN_0849,CUST_042,28/03/2023 14:00,Grocery,74.51,Online,Male,,14,Afternoon,0,Evening,1,3,0.333333333
+TXN_0661,CUST_042,17/04/2023 21:40,Home,103.41,Online,M,22.0,21,Evening,0,Afternoon ,1,4,0.25
+TXN_0194,CUST_042,23/05/2023 21:47,Electronics,159.14,Online,Male,22.0,21,Evening,0,Evening,1,5,0.2
+TXN_0446,CUST_042,9/06/2023 20:56,Grocery,183.91,Online,Male,22.0,20,Evening,0,Evening,1,6,0.166666667
+TXN_1058,CUST_042,13/06/2023 23:23,Clothing,204.22,Online,Male,22.0,23,Evening,0,Evening,1,7,0.142857143
+TXN_0652,CUST_042,23/06/2023 13:59,Home,171.02,Online,Male,22.0,13,Afternoon,0,Evening,1,8,0.125
+TXN_0368,CUST_043,30/01/2023 7:32,Home,41.25,In-Store,Male,44.0,7,Morning,0,Afternoon,0,1,0.0
+TXN_0711,CUST_043,4/02/2023 18:02,Home,151.19,In-Store,Male,44.0,18,Evening,1,Morning,1,2,0.5
+TXN_0235,CUST_043,5/02/2023 7:56,Clothing,95.84,In-Store,Male,44.0,7,Morning,1,Evening,1,3,0.333333333
+TXN_0469,CUST_043,17/02/2023 18:04,Home,226.3,In-Store,Male,44.0,18,Evening,0,Morning,2,4,0.5
+TXN_0870,CUST_043,25/03/2023 16:06,Clothing,103.48,In-Store,Male,44.0,16,Afternoon,1,Evening,2,5,0.4
+TXN_0681,CUST_043,29/03/2023 10:30,Electronics,210.75,In-Store, Male,44.0,10,Morning,0,Afternoon ,2,6,0.333333333
+TXN_1030,CUST_043,18/05/2023 10:48,Home,18.92,Online ,Male,44.0,10,Morning,0,Morning,3,7,0.428571429
+TXN_0877,CUST_043,20/06/2023 11:53,Home,44.85,In-Store,Male,44.0,11,Morning,0,Morning,4,8,0.5
+TXN_1074,CUST_043,24/06/2023 9:21,Clothing,202.68,In-Store,Male,44.0,9,Morning,1, morning ,5,9,0.555555556
+TXN_0119,CUST_043,25/06/2023 9:50,Electronics,109.07,In-Store,Male,44.0,9,Morning,1, morning ,6,10,0.6
+TXN_0021,CUST_044,7/01/2023 9:43,Clothing,180.77, online,Female,63.0,9,Morning,1,Morning,1,1,1.0
+TXN_0862,CUST_044,8/01/2023 12:03,Clothing,211.22,In-Store,Female,63.0,12,Afternoon,1,Morning,2,2,1.0
+TXN_1066,CUST_044,27/02/2023 17:36,Electronics,213.72,In-Store,Female,63.0,17,Evening,0,Afternoon ,2,3,0.666666667
+TXN_0429,CUST_044,9/03/2023 12:28,Home,219.28,In-Store,Female,63.0,12,Afternoon,0,,2,4,0.5
+TXN_0151,CUST_044,25/03/2023 7:24,Grocery,204.79,In-Store,Female,63.0,7,Morning,1,Afternoon,2,5,0.4
+TXN_0293,CUST_044,7/04/2023 10:36,Clothing,162.73,In-Store,Female,63.0,10,Morning,0,Morning,3,6,0.5
+TXN_0554,CUST_044,9/04/2023 11:48,Electronics,106.52,In-Store,Female,63.0,11,Morning,1,Morning,4,7,0.571428571
+TXN_0902,CUST_044,24/05/2023 11:57,Home,61.79,In-Store,Female,63.0,11,Morning,0,Morning,5,8,0.625
+TXN_0428,CUST_044,2/06/2023 9:02,Electronics,172.8,In-Store,Female,63.0,9,Morning,0,Morning,6,9,0.666666667
+TXN_0805,CUST_044,12/06/2023 8:46,Grocery,211.11,In-Store,Female,63.0,8,Morning,0,Morning,7,10,0.7
+TXN_1045,CUST_044,21/06/2023 13:29,Home,136.84,In-Store,Female,63.0,13,Afternoon,0,Morning,8,11,0.727272727
+TXN_0843,CUST_044,22/06/2023 7:15,Electronics,68.08,In-Store,Female,63.0,7,Morning ,0,Afternoon,8,12,0.666666667
+TXN_0887,CUST_045,11/02/2023 19:56,Home,128.77,Online,Male,60.0,19,Evening,1,Evening,0,1,0.0
+TXN_0864,CUST_045,4/03/2023 19:18,Electronics,188.95,Online,Male,60.0,19,Evening,1,Evening,0,2,0.0
+TXN_1022,CUST_045,13/03/2023 21:20,Electronics,155.94,Online,Male,60.0,21,Evening,0,Evening,0,3,0.0
+TXN_0974,CUST_045,12/04/2023 10:27,Home,180.19,instore,Male,60.0,10,Morning,0,Evening,0,4,0.0
+TXN_0309,CUST_045,28/04/2023 21:10,Home,138.71,Online,Male,60.0,21,Evening,0,Morning,1,5,0.2
+TXN_0051,CUST_045,2/05/2023 22:02,Clothing,190.51,Online,Male,60.0,22,Evening,0,Evening,1,6,0.166666667
+TXN_0592,CUST_045,9/05/2023 19:09,Electronics,177.86,Online,Male,60.0,19,Evening,0,Evening,1,7,0.142857143
+TXN_0672,CUST_045,10/05/2023 21:11,Grocery,75.21,Online,Male,60.0,21,Evening,0,Evening,1,8,0.125
+TXN_0630,CUST_045,4/06/2023 16:29,Electronics,84.13,Online,Male,60.0,16,Afternoon,1,Evening,1,9,0.111111111
+TXN_0133,CUST_045,6/06/2023 18:50,Electronics,61.66,Online,Male,60.0,18,Evening,0,Afternoon,1,10,0.1
+TXN_0900,CUST_045,8/06/2023 19:37,Grocery,30.88,Online,Male,60.0,19,Evening,0,evening,1,11,0.090909091
+TXN_1194,CUST_045,9/06/2023 14:44,Home,201.34,Online,Male,60.0,14,Afternoon,0,Evening,1,12,0.083333333
+TXN_1100,CUST_045,12/06/2023 18:02,Home,214.75,Online,Male,60.0,18,Evening,0,Afternoon,1,13,0.076923077
+TXN_0289,CUST_046,15/02/2023 18:25,Electronics,220.92,Online,Female,65.0,18,Evening,0,Evening,0,1,0.0
+TXN_0300,CUST_046,23/02/2023 10:39,Grocery,92.75,Online,Female,65.0,10,Morning,0,Evening,0,2,0.0
+TXN_0186,CUST_046,17/03/2023 21:50,Grocery,245.71,Online,Female,65.0,21,Evening,0,Morning,1,3,0.333333333
+TXN_1122,CUST_046,29/03/2023 20:35,Home,201.66,Online,Female,65.0,20,Evening,0,Evening,1,4,0.25
+TXN_0830,CUST_046,1/04/2023 23:15,Electronics,11.21,Online,Female,65.0,23,Evening,1,Evening,1,5,0.2
+TXN_0683,CUST_046,11/04/2023 22:54,Electronics,247.47,Online,Female,65.0,22,Evening,0,Evening,1,6,0.166666667
+TXN_0400,CUST_046,6/06/2023 23:51,Clothing,92.15,instore,Female,65.0,23,Evening,0,Evening,1,7,0.142857143
+TXN_0146,CUST_047,10/01/2023 9:42,Grocery,205.65,In-Store, Female ,27.0,9,Morning,0,Morning,1,1,1.0
+TXN_0727,CUST_047,19/04/2023 10:38,Grocery,40.57,In-Store,Female,27.0,10,Morning,0, morning ,2,2,1.0
+TXN_0176,CUST_047,19/04/2023 13:38,Clothing,129.65, online,Female,27.0,13,Afternoon,0,Morning,3,3,1.0
+TXN_1173,CUST_047,29/04/2023 11:33,Clothing,204.4,In-Store,Female,27.0,11,Morning,1,Afternoon,3,4,0.75
+TXN_0888,CUST_047,30/04/2023 12:13,Home,216.23,In-Store,Female,27.0,12,Afternoon,1,Morning,4,5,0.8
+TXN_0127,CUST_047,14/05/2023 11:43,Electronics,40.68,In-Store,Female,27.0,11,Morning,1,Afternoon,4,6,0.666666667
+TXN_0857,CUST_047,17/06/2023 12:21,Home,187.93,In-Store,Female,27.0,12,Afternoon,1,Morning,5,7,0.714285714
+TXN_0371,CUST_048,7/01/2023 9:49,Electronics,96.64, online,Female,72.0,9,Morning ,1,Morning,1,1,1.0
+TXN_0082,CUST_048,21/01/2023 7:05,Home,236.82,In-Store, Female ,72.0,7,Morning,1,Morning,2,2,1.0
+TXN_0060,CUST_048,8/03/2023 11:56,Grocery,228.95,In-Store, Female ,72.0,11,Morning,0,Morning,3,3,1.0
+TXN_0330,CUST_048,7/04/2023 8:51,Home,126.81,In-Store,Female,72.0,8,Morning,0,Morning,4,4,1.0
+TXN_0311,CUST_048,9/04/2023 9:11,Home,12.48,In-Store,Female,72.0,9,Morning,1,Morning,5,5,1.0
+TXN_0056,CUST_048,13/04/2023 11:04,Home,145.67,In-Store,Female,72.0,11,Morning,0,Morning,6,6,1.0
+TXN_1090,CUST_048,15/04/2023 8:46,Grocery,77.3,In-Store,Female,72.0,8,Morning,1,Morning,7,7,1.0
+TXN_0321,CUST_048,21/04/2023 11:50,Clothing,88.23,In-Store,Female,72.0,11,Morning,0,Morning,8,8,1.0
+TXN_0436,CUST_048,4/05/2023 7:22,Clothing,,In-Store,Female,72.0,7,Morning,0,Morning,9,9,1.0
+TXN_0685,CUST_048,8/05/2023 7:57,Clothing,170.33,In-Store,Female,72.0,7,Morning,0,Morning,10,10,1.0
+TXN_0835,CUST_048,15/05/2023 9:19,Clothing,85.43,instore,Female,72.0,9,Morning,0,Morning,11,11,1.0
+TXN_0578,CUST_048,17/05/2023 8:20,Clothing,186.99,In-Store,Female,72.0,8,Morning,0,Morning,12,12,1.0
+TXN_1010,CUST_048,18/05/2023 9:25,Home,193.55,In-Store,Female,72.0,9,Morning,0, morning ,13,13,1.0
+TXN_1064,CUST_048,21/05/2023 10:54,Grocery,147.61,In-Store,Female,72.0,10,Morning,1,Morning,14,14,1.0
+TXN_0359,CUST_048,24/05/2023 7:33,Grocery,134.95,In-Store,Female,72.0,7,Morning,0,Morning,15,15,1.0
+TXN_0773,CUST_048,10/06/2023 10:26,Electronics,24.65,In-Store,Female,72.0,10,Morning,1,Morning,16,16,1.0
+TXN_0306,CUST_048,21/06/2023 11:10,Home,126.46,In-Store,Female,72.0,11,Morning,0,Morning,17,17,1.0
+TXN_1125,CUST_048,23/06/2023 8:32,Electronics,139.9,In-Store,Female,72.0,8,Morning,0,Morning,18,18,1.0
+TXN_0319,CUST_049,12/01/2023 22:19,Electronics,235.23,Online,Female,35.0,22,Evening,0,Evening,0,1,0.0
+TXN_0569,CUST_049,5/02/2023 18:16,Clothing,55.59, online,Female,35.0,18,Evening,1,Evening,0,2,0.0
+TXN_0296,CUST_049,9/02/2023 9:27,Clothing,86.13,Online,Female,35.0,9,Morning,0,Evening,0,3,0.0
+TXN_0739,CUST_049,11/02/2023 17:04,Electronics,51.82,Online,Female,35.0,17,Evening,1,Morning,1,4,0.25
+TXN_1075,CUST_049,15/03/2023 10:04,Grocery,143.0,Online,Female,35.0,10,Morning,0,Evening,1,5,0.2
+TXN_0122,CUST_049,20/03/2023 18:40,Home,240.08,Online,Female,35.0,18,Evening,0,Morning,2,6,0.333333333
+TXN_0938,CUST_049,21/03/2023 10:29,Grocery,133.1,Online,Female,35.0,10,Morning,0,Evening,2,7,0.285714286
+TXN_0356,CUST_049,22/03/2023 20:22,Clothing,95.38,Online,Female,35.0,20,Evening,0,Morning,3,8,0.375
+TXN_0192,CUST_049,11/04/2023 17:26,Grocery,196.86,Online,Female,35.0,17,Evening,0,Evening,3,9,0.333333333
+TXN_0195,CUST_049,12/04/2023 10:40,Electronics,165.03,Online,Female,35.0,10,Morning,0,Evening,3,10,0.3
+TXN_0631,CUST_049,14/04/2023 22:09,Grocery,226.19,Online,Female,35.0,22,Evening,0,Morning,4,11,0.363636364
+TXN_0140,CUST_049,4/06/2023 16:20,Clothing,185.09,Online,Female,35.0,16,Afternoon,1,Evening,4,12,0.333333333
+TXN_0036,CUST_049,9/06/2023 20:25,Home,242.87,Online,Female,35.0,20,Evening,0,Afternoon,4,13,0.307692308
+TXN_1003,CUST_049,16/06/2023 18:27,Home,45.7,Online,Female,35.0,18,Evening,0,Evening,4,14,0.285714286
+TXN_0001,CUST_049,17/06/2023 23:46,Home,10.1,Online,Female,35.0,23,Evening,1,Evening,4,15,0.266666667
+TXN_0096,CUST_050,4/01/2023 16:41,Clothing,186.17,In-Store,Female,26.0,16,Afternoon,0,Evening,0,1,0.0
+TXN_0301,CUST_050,30/01/2023 15:19,Electronics,58.81,In-Store,Female,26.0,15,Afternoon,0,Afternoon,0,2,0.0
+TXN_0699,CUST_050,17/02/2023 15:19,Electronics,51.79,In-Store,Female,26.0,15,Afternoon,0,Afternoon,0,3,0.0
+TXN_0641,CUST_050,20/02/2023 10:19,Clothing,52.02,Online,Female,26.0,10,Morning,0,Afternoon,0,4,0.0
+TXN_0013,CUST_050,4/03/2023 17:00,Home,108.52,Online, Female ,26.0,17,Evening,1,Morning,1,5,0.2
+TXN_1163,CUST_050,15/03/2023 9:57,Electronics,66.62,In-Store,Female,26.0,9,Morning,0,Evening,1,6,0.166666667
+TXN_0705,CUST_050,24/03/2023 21:46,Electronics,183.96,Online,Female,26.0,21,Evening,0,Morning,2,7,0.285714286
+TXN_0881,CUST_050,5/04/2023 9:49,Clothing,163.13,In-Store,Female,26.0,9,Morning,0,Evening,2,8,0.25
+TXN_0175,CUST_050,12/04/2023 19:40,Clothing,236.52,Online,Female,26.0,19,Evening,0, morning ,3,9,0.333333333
+TXN_0879,CUST_050,18/05/2023 11:19,Clothing,155.04,In-Store,Female,26.0,11,Morning,0,Evening,3,10,0.3
+TXN_0513,CUST_050,24/05/2023 8:36,Grocery,125.35,Online,Female,26.0,8,Morning,0,Morning,4,11,0.363636364
+TXN_0347,CUST_050,13/06/2023 16:43,Electronics,230.11,Online,Female,26.0,16,Afternoon,0,Morning,5,12,0.416666667
+TXN_0381,CUST_050,22/06/2023 22:12,Clothing,98.74,In-Store,Female,26.0,22,Evening,0,Afternoon,5,13,0.384615385
+TXN_1039,CUST_051,2/03/2023 20:23,Electronics,190.12,Online,Male,59.0,20,Evening,0,Evening,0,1,0.0
+TXN_0402,CUST_051,11/03/2023 9:57,Grocery,194.97,Online,Male,59.0,9,Morning,1,Evening,0,2,0.0
+TXN_1061,CUST_051,14/03/2023 22:07,Grocery,96.52,Online,Male,59.0,22,Evening,0,Morning,1,3,0.333333333
+TXN_0855,CUST_051,22/03/2023 22:06,Clothing,164.94,Online,Male,59.0,22,Evening,0,Evening,1,4,0.25
+TXN_0510,CUST_051,11/04/2023 23:04,Electronics,228.68,Online,Male,59.0,23,Evening,0,Evening,1,5,0.2
+TXN_1179,CUST_051,9/06/2023 8:00,Home,246.85,Online,Male,59.0,8,Morning ,0,Evening,1,6,0.166666667
+TXN_0908,CUST_051,26/06/2023 18:59,Clothing,175.42,Online,Male,59.0,18,Evening,0,Morning,2,7,0.285714286
+TXN_1184,CUST_052,30/01/2023 10:20,Home,220.94,instore,Male,36.0,10,Morning,0,Morning,1,1,1.0
+TXN_0269,CUST_052,2/02/2023 12:45,Grocery,43.2,In-Store,Male,36.0,12,Afternoon,0,Morning,2,2,1.0
+TXN_0355,CUST_052,18/02/2023 7:05,Home,110.17,In-Store,Male,36.0,7,Morning,1,Afternoon,2,3,0.666666667
+TXN_0215,CUST_052,24/02/2023 8:27,Grocery,122.68,In-Store,Male,36.0,8,Morning,0,Morning,3,4,0.75
+TXN_0203,CUST_052,8/03/2023 12:10,Electronics,196.1,In-Store,Male,36.0,12,Afternoon,0,Morning,4,5,0.8
+TXN_0507,CUST_052,12/03/2023 11:38,Home,152.83,In-Store,Male,,11,Morning,1,Afternoon,4,6,0.666666667
+TXN_0305,CUST_052,14/03/2023 11:51,Electronics,22.63,In-Store,Male,36.0,11,Morning,0,Morning,5,7,0.714285714
+TXN_1020,CUST_052,25/05/2023 10:27,Grocery,14.9,instore,Male,36.0,10,Morning,0, morning ,6,8,0.75
+TXN_0858,CUST_052,29/05/2023 16:08,Grocery,82.6,In-Store,Male,36.0,16,Afternoon,0,Morning,7,9,0.777777778
+TXN_0102,CUST_052,31/05/2023 17:27,Home,165.13,In-Store,Male,36.0,17,Evening,0,Afternoon,7,10,0.7
+TXN_0130,CUST_052,3/06/2023 10:56,Electronics,53.05,In-Store,Male,36.0,10,Morning,1,evening,7,11,0.636363636
+TXN_0131,CUST_052,9/06/2023 7:09,Electronics,85.29,In-Store,Male,36.0,7,Morning,0,Morning,8,12,0.666666667
+TXN_0243,CUST_052,14/06/2023 15:33,Grocery,164.91,In-Store,Male,36.0,15,Afternoon,0,Morning,9,13,0.692307692
+TXN_0642,CUST_052,20/06/2023 11:41,Grocery,82.47,In-Store,Male,36.0,11,Morning,0,Afternoon,9,14,0.642857143
+TXN_0338,CUST_052,30/06/2023 10:26,Clothing,177.4,In-Store,Male,36.0,10,Morning,0,Morning,10,15,0.666666667
+TXN_0312,CUST_053,5/01/2023 8:50,Clothing,27.2,In-Store,Male,63.0,8,Morning,0,Morning,1,1,1.0
+TXN_0092,CUST_053,21/01/2023 7:00,Electronics,171.92,In-Store,Male,63.0,7,Morning,1, morning ,2,2,1.0
+TXN_0505,CUST_053,2/02/2023 10:22,Clothing,217.78,In-Store,Male,63.0,10,Morning,0,Morning,3,3,1.0
+TXN_1096,CUST_053,25/02/2023 9:13,Home,218.86,In-Store,Male,110.0,9,Morning,1,Morning,4,4,1.0
+TXN_0758,CUST_053,27/02/2023 9:49,Home,19.8,In-Store,male,63.0,9,Morning,0,Morning,5,5,1.0
+TXN_0310,CUST_053,9/03/2023 18:00,Grocery,75.68,In-Store,Male,63.0,18,Evening,0,Morning,6,6,1.0
+TXN_0345,CUST_053,22/03/2023 9:20,Home,193.74,In Store,male,63.0,9,Morning,0,Evening,6,7,0.857142857
+TXN_1025,CUST_053,5/04/2023 7:13,Clothing,119.26,In-Store,Male,63.0,7,Morning,0,Morning,7,8,0.875
+TXN_0990,CUST_053,6/04/2023 15:31,Electronics,62.33,In-Store,Male,63.0,15,Afternoon,0,Morning,8,9,0.888888889
+TXN_0861,CUST_053,9/04/2023 11:11,Electronics,234.32,In-Store,Male,63.0,11,Morning,1,Afternoon,8,10,0.8
+TXN_0551,CUST_053,29/04/2023 18:55,Home,95.72,In-Store,Male,63.0,18,Evening,1,Morning,9,11,0.818181818
+TXN_0936,CUST_053,2/05/2023 8:44,Clothing,104.06,In-Store,Male,63.0,8,Morning,0,Evening,9,12,0.75
+TXN_0794,CUST_053,8/05/2023 11:08,Electronics,48.33,In-Store,Male,63.0,11,Morning,0,Morning,10,13,0.769230769
+TXN_0239,CUST_053,5/06/2023 7:25,Clothing,159.56,In-Store,M,63.0,7,Morning ,0,Morning,11,14,0.785714286
+TXN_0545,CUST_054,24/01/2023 21:01,Grocery,144.91,instore,Female,,21,Evening,0,Morning,1,1,1.0
+TXN_0704,CUST_054,1/02/2023 17:38,Clothing,117.83,Online,Female,40.0,17,Evening,0,Evening,1,2,0.5
+TXN_0797,CUST_054,14/02/2023 9:39,Home,99.99,Online,Female,40.0,9,Morning,0,Evening,1,3,0.333333333
+TXN_0037,CUST_054,10/03/2023 13:20,Home,101.12,Online,Female,40.0,13,Afternoon,0,Morning,2,4,0.5
+TXN_0443,CUST_054,10/03/2023 23:35,Clothing,210.78,Online,Female,40.0,23,Evening,0,Afternoon,2,5,0.4
+TXN_0238,CUST_054,13/03/2023 17:08,Home,82.65,Online,Female,40.0,17,Evening,0,Evening,2,6,0.333333333
+TXN_0788,CUST_054,14/03/2023 18:46,Electronics,141.28,Online,Female,40.0,18,Evening,0,Evening,2,7,0.285714286
+TXN_0470,CUST_054,18/03/2023 18:45,Electronics,100.32,Online,Female,40.0,18,Evening,1,Evening,2,8,0.25
+TXN_0840,CUST_054,9/04/2023 15:41,Grocery,188.99, online,Female,40.0,15, afternoon,1,Evening,2,9,0.222222222
+TXN_0297,CUST_054,28/04/2023 17:07,Electronics,245.2,Online,Female,40.0,17,Evening,0,Afternoon ,2,10,0.2
+TXN_0823,CUST_054,2/05/2023 18:14,Grocery,158.77,Online,female,92.0,18,Evening,0,Evening,2,11,0.181818182
+TXN_0504,CUST_054,21/05/2023 20:11,Clothing,84.6,Online,F,40.0,20,Evening,1,Evening,2,12,0.166666667
+TXN_0827,CUST_054,27/06/2023 17:17,Home,133.18,Online,Female,40.0,17,Evening,0,Evening,2,13,0.153846154
+TXN_0609,CUST_055,8/02/2023 17:01,Electronics,38.51,In-Store,Male,57.0,17,Evening,0,Morning,1,1,1.0
+TXN_0390,CUST_055,14/02/2023 11:35,Electronics,181.28,In-Store,Male,57.0,11,Morning,0,Evening,1,2,0.5
+TXN_0916,CUST_055,2/03/2023 7:39,Electronics,247.8,In-Store,Male,57.0,7,Morning,0,Morning,2,3,0.666666667
+TXN_0736,CUST_055,4/03/2023 9:11,Electronics,206.19,In-Store,Male,57.0,9,Morning,1, morning ,3,4,0.75
+TXN_0132,CUST_055,4/03/2023 10:05,Grocery,47.14,In-Store,Male,57.0,10,Morning,1,Morning,4,5,0.8
+TXN_0520,CUST_055,22/04/2023 10:32,Electronics,117.94,In-Store,Male,57.0,10,Morning,1,Morning,5,6,0.833333333
+TXN_0125,CUST_055,31/05/2023 7:09,Electronics,210.38,In-Store,Male,57.0,7,Morning,0,Morning,6,7,0.857142857
+TXN_1050,CUST_055,24/06/2023 9:57,Clothing,26.56,In-Store,Male,57.0,9,Morning,1,Morning,7,8,0.875
+TXN_0457,CUST_056,2/02/2023 17:36,Clothing,,In-Store,Female,62.0,17,Evening,0,Evening,0,1,0.0
+TXN_0649,CUST_056,15/02/2023 16:03,Grocery,217.02,In-Store,Female,62.0,16,Afternoon,0,Evening,0,2,0.0
+TXN_0707,CUST_056,25/03/2023 9:35,Home,225.6,In-Store,Female,62.0,9,Morning,1,Afternoon,0,3,0.0
+TXN_0099,CUST_056,22/04/2023 21:34,Home,175.44,Online,Female,62.0,21,Evening,1,Morning,1,4,0.25
+TXN_1161,CUST_056,9/06/2023 18:53,Grocery,67.87,In-Store, Female ,62.0,18,Evening,0,Evening,1,5,0.2
+TXN_0712,CUST_057,3/01/2023 7:10,Electronics,74.13,In-Store,Female,28.0,7,Morning,0,Morning,1,1,1.0
+TXN_0891,CUST_057,10/01/2023 8:41,Grocery,249.7,In-Store,Female,28.0,8,Morning,0,Morning,2,2,1.0
+TXN_0025,CUST_057,1/02/2023 10:43,Clothing,234.48,In-Store,Female,28.0,10,Morning,0,Morning,3,3,1.0
+TXN_0061,CUST_057,1/02/2023 11:37,Clothing,165.5,In-Store,Female,28.0,11,Morning,0, morning ,4,4,1.0
+TXN_0800,CUST_057,19/02/2023 7:11,Home,100.22,In-Store,Female,,7,Morning,1,Morning,5,5,1.0
+TXN_0335,CUST_057,25/02/2023 10:20,Clothing,121.04,In-Store,Female,28.0,10,Morning,1,Morning,6,6,1.0
+TXN_0557,CUST_057,26/03/2023 7:17,Home,98.63,In-Store,Female,28.0,7,Morning ,1,Morning,7,7,1.0
+TXN_0544,CUST_057,2/04/2023 16:00,Grocery,231.63,In-Store,Female,28.0,16,Afternoon,1,Morning,8,8,1.0
+TXN_0771,CUST_057,9/04/2023 12:35,Clothing,191.58,In-Store,Female,28.0,12, afternoon,1,Afternoon,8,9,0.888888889
+TXN_0245,CUST_057,21/04/2023 10:00,Electronics,182.33,In-Store,Female,28.0,10,Morning,0,Afternoon ,8,10,0.8
+TXN_1186,CUST_057,7/05/2023 7:33,Grocery,216.07,In-Store,Female,28.0,7,Morning,1,Morning,9,11,0.818181818
+TXN_0367,CUST_057,10/05/2023 11:13,Clothing,222.36,In-Store,Female,28.0,11,Morning,0,Morning,10,12,0.833333333
+TXN_0605,CUST_057,14/05/2023 13:42,Grocery,217.74, online,Female,28.0,13,Afternoon,1,Morning,11,13,0.846153846
+TXN_1152,CUST_057,15/05/2023 11:50,Clothing,163.22,In-Store,Female,28.0,11,Morning,0,Afternoon,11,14,0.785714286
+TXN_1099,CUST_057,18/06/2023 9:31,Grocery,61.26,In-Store,Female,28.0,9,Morning,1,Morning,12,15,0.8
+TXN_0052,CUST_058,17/01/2023 22:36,Electronics,204.53,Online,Male,19.0,22,Evening,0,Morning,1,1,1.0
+TXN_0410,CUST_058,19/01/2023 19:40,Electronics,109.64,Online,Male,19.0,19,Evening,0,Evening,1,2,0.5
+TXN_0580,CUST_058,16/02/2023 9:53,Grocery,16.14,Online,Male,19.0,9,Morning,0,Evening,1,3,0.333333333
+TXN_0966,CUST_058,19/02/2023 18:29,Grocery,69.58,Online,Male,19.0,18,Evening,1,Morning,2,4,0.5
+TXN_0207,CUST_058,12/03/2023 17:06,Home,186.34,Online,Male,19.0,17,Evening,1,Evening,2,5,0.4
+TXN_0182,CUST_058,7/04/2023 22:28,Clothing,17.6,Online,Male,19.0,22,Evening,0,Evening,2,6,0.333333333
+TXN_0674,CUST_058,15/04/2023 23:55,Grocery,101.83,Online,Male,19.0,23,Evening,1,Evening,2,7,0.285714286
+TXN_0442,CUST_058,27/04/2023 12:26,Clothing,208.54,Online,Male,19.0,12,Afternoon,0,Evening,2,8,0.25
+TXN_0930,CUST_058,30/04/2023 8:21,Home,147.87,Online,Male,19.0,8,Morning,1,Afternoon,2,9,0.222222222
+TXN_0220,CUST_058,11/06/2023 18:47,Grocery,131.5,Online,Male,19.0,18,Evening,1,Morning,3,10,0.3
+TXN_0343,CUST_058,15/06/2023 13:49,Electronics,231.33,Online,Male,19.0,13,Afternoon,0,Evening,3,11,0.272727273
+TXN_1190,CUST_058,19/06/2023 20:29,Clothing,184.81,Online,Male,19.0,20,Evening,0,Afternoon,3,12,0.25
+TXN_1018,CUST_059,29/01/2023 21:48,Home,223.31,Online,Male,25.0,21,Evening,1,Morning,1,1,1.0
+TXN_0081,CUST_059,6/02/2023 22:42,Clothing,214.55,Online,Male,25.0,22,Evening,0,Evening,1,2,0.5
+TXN_0322,CUST_059,13/02/2023 15:41,Home,86.74,Online,Male,25.0,15,Afternoon,0,evening,1,3,0.333333333
+TXN_0112,CUST_059,31/03/2023 12:02,Clothing,217.03,Online,Male,25.0,12,Afternoon,0,Afternoon,1,4,0.25
+TXN_0747,CUST_059,30/04/2023 23:11,Electronics,81.76,Online,Male,25.0,23,Evening,1,Afternoon,1,5,0.2
+TXN_0535,CUST_059,7/05/2023 18:49,Clothing,50.08,instore,Male,25.0,18,Evening,1,Evening,1,6,0.166666667
+TXN_1035,CUST_059,19/05/2023 18:14,Home,64.2,Online,Male,25.0,18,Evening,0,Evening,1,7,0.142857143
+TXN_0939,CUST_059,4/06/2023 20:25,Electronics,18.03,Online,Male,25.0,20,Evening,1,Evening,1,8,0.125
+TXN_0066,CUST_059,21/06/2023 16:24,Clothing,90.86,Online,Male,25.0,16,Afternoon,0,Evening,1,9,0.111111111
+TXN_0618,CUST_059,26/06/2023 17:24,Home,45.07,Online,Male,25.0,17,Evening,0,Afternoon,1,10,0.1
+TXN_0177,CUST_060,25/01/2023 16:27,Grocery,88.05,Online,Female,57.0,16,Afternoon,0,Afternoon,0,1,0.0
+TXN_0997,CUST_060,26/01/2023 21:18,Clothing,116.09,Online,Female,57.0,21,Evening,0,Afternoon,0,2,0.0
+TXN_1144,CUST_060,8/02/2023 8:03,Electronics,153.94,Online,Female,57.0,8,Morning,0,Evening,0,3,0.0
+TXN_0836,CUST_060,26/02/2023 22:13,Electronics,228.25,Online,Female,57.0,22,Evening,1, morning ,1,4,0.25
+TXN_0968,CUST_060,20/03/2023 17:40,Grocery,34.92,Online,Female,57.0,17,Evening,0,Evening,1,5,0.2
+TXN_1059,CUST_060,7/05/2023 19:43,Home,100.0,In Store,Female,57.0,19,Evening,1,Evening,1,6,0.166666667
+TXN_0495,CUST_060,8/06/2023 21:18,Clothing,92.93,Online,Female,57.0,21,Evening,0,Evening,1,7,0.142857143
+TXN_0923,CUST_060,17/06/2023 23:02,Electronics,143.77,Online,Female,57.0,23,Evening,1,Evening,1,8,0.125
+TXN_1147,CUST_061,21/02/2023 19:29,Home,187.94,In-Store,Female,,19,Evening,0,Afternoon,0,1,
+TXN_0279,CUST_061,16/03/2023 11:16,Clothing,23.52,In Store,Female,72.0,11,Morning,0,Evening,0,2,0.0
+TXN_0927,CUST_061,18/03/2023 7:51,Clothing,227.68,Online,Female,72.0,7,Morning,1,Morning,1,3,0.333333333
+TXN_1031,CUST_061,24/03/2023 14:53,Clothing,148.17,In-Store,Female,72.0,14, afternoon,0,Morning,2,4,0.5
+TXN_0673,CUST_061,19/04/2023 11:41,Electronics,83.26,Online,Female,,11,Morning,0,Afternoon ,2,5,0.4
+TXN_0391,CUST_061,12/05/2023 12:21,Home,110.22,In-Store,Female,72.0,12,Afternoon,0,Morning,3,6,0.5
+TXN_0430,CUST_061,11/06/2023 8:21,Clothing,243.91,Online,Female,72.0,8,Morning ,1,Afternoon,3,7,0.428571429
+TXN_0536,CUST_061,17/06/2023 18:58,Home,222.43,Online,Female,72.0,18,Evening,1,Morning,4,8,0.5
+TXN_0811,CUST_062,9/01/2023 15:38,Electronics,28.68,In-Store,Female,49.0,15,Afternoon,0,Morning,1,1,1.0
+TXN_1197,CUST_062,19/01/2023 11:56,Electronics,34.11,In-Store,Female,49.0,11,Morning,0,Afternoon,1,2,0.5
+TXN_1101,CUST_062,20/02/2023 18:38,Clothing,, online,F,49.0,18,Evening,0,Morning,2,3,0.666666667
+TXN_0625,CUST_062,21/02/2023 9:00,Clothing,107.2,In-Store,Female,49.0,9,Morning,0,Evening,2,4,0.5
+TXN_0656,CUST_062,28/02/2023 11:07,Grocery,174.76,In-Store,Female,49.0,11,Morning,0,Morning,3,5,0.6
+TXN_0516,CUST_062,9/04/2023 17:57,Home,49.73,In-Store,Female,49.0,17,Evening,1,Morning,4,6,0.666666667
+TXN_0514,CUST_062,24/05/2023 11:34,Electronics,248.24,In-Store,Female,49.0,11,Morning,0,Evening,4,7,0.571428571
+TXN_1141,CUST_063,22/02/2023 9:06,Grocery,65.18, online,Female,52.0,9,Morning,0,Morning,1,1,1.0
+TXN_0593,CUST_063,27/02/2023 12:06,Electronics,91.39,In-Store,Female,52.0,12,Afternoon,0,Morning,2,2,1.0
+TXN_0744,CUST_063,27/02/2023 12:22,Home,154.9,In-Store,Female,52.0,12,Afternoon,0,Afternoon,2,3,0.666666667
+TXN_1166,CUST_063,14/03/2023 9:36,Electronics,67.27,In Store,Female,52.0,9,Morning,0,Afternoon,2,4,0.5
+TXN_0481,CUST_063,26/03/2023 13:24,Clothing,75.16,In-Store,Female,52.0,13,Afternoon,1,Morning,3,5,0.6
+TXN_0422,CUST_063,6/06/2023 7:17,Home,247.44,In-Store,Female,52.0,7,Morning,0,Afternoon,3,6,0.5
+TXN_0803,CUST_063,13/06/2023 10:47,Electronics,20.55,In-Store,Female,52.0,10,Morning,0,Morning,4,7,0.571428571
+TXN_0657,CUST_063,22/06/2023 7:13,Electronics,11.89,In-Store,female,52.0,7,Morning,0, morning ,5,8,0.625
+TXN_1149,CUST_064,23/01/2023 21:30,Clothing,28.77,Online,Female,29.0,21,Evening,0,Evening,0,1,0.0
+TXN_0988,CUST_064,21/02/2023 20:48,Grocery,243.47,In-Store,Female,29.0,20,Evening,0,Evening,0,2,0.0
+TXN_0166,CUST_064,10/03/2023 10:20,Home,167.79,In-Store,Female,29.0,10,Morning,0,Evening,0,3,0.0
+TXN_0738,CUST_064,12/03/2023 15:06,Clothing,123.18,In-Store,Female,29.0,15,Afternoon,1,Morning,1,4,0.25
+TXN_0271,CUST_064,30/03/2023 22:57,Grocery,57.51,Online,Female,29.0,22,Evening,0,Afternoon,1,5,0.2
+TXN_0276,CUST_064,25/04/2023 19:02,Home,69.85,Online , Female ,29.0,19,Evening,0,Evening,1,6,0.166666667
+TXN_0103,CUST_064,16/05/2023 22:19,Electronics,210.17,Online,Female,29.0,22,Evening,0,Evening,1,7,0.142857143
+TXN_0488,CUST_064,23/05/2023 10:21,Home,112.11,Online,Female,29.0,10,Morning,0,Evening,1,8,0.125
+TXN_0583,CUST_064,29/06/2023 16:02,Electronics,163.61,In-Store,Female,29.0,16,Afternoon,0,Morning,2,9,0.222222222
+TXN_0439,CUST_064,30/06/2023 22:48,Home,177.95,Online,Female,29.0,22,Evening,0,Afternoon,2,10,0.2
+TXN_0234,CUST_065,12/01/2023 19:16,Clothing,179.25,In Store,Female,49.0,19,Evening,0,Morning,1,1,1.0
+TXN_0757,CUST_065,11/02/2023 20:09,Grocery,221.84,Online,Female,49.0,20,Evening,1,Evening,1,2,0.5
+TXN_0522,CUST_065,5/03/2023 17:24,Grocery,177.12,Online,Female,49.0,17,Evening,1,Evening,1,3,0.333333333
+TXN_1165,CUST_065,20/03/2023 18:22,Home,79.65,Online,Female,49.0,18,Evening,0,Evening,1,4,0.25
+TXN_0065,CUST_065,1/04/2023 21:41,Grocery,108.41,Online,Female,,21,Evening,1,Evening,1,5,0.2
+TXN_0806,CUST_065,3/04/2023 16:08,Electronics,98.45,Online,Female,49.0,16,Afternoon,0,Evening,1,6,0.166666667
+TXN_0225,CUST_065,15/04/2023 11:34,Clothing,205.65,Online,Female,,11,Morning,1,Afternoon,1,7,0.142857143
+TXN_0957,CUST_065,16/04/2023 19:50,Home,211.02,Online,Female,49.0,19,Evening,1,Morning,2,8,0.25
+TXN_0154,CUST_066,3/02/2023 11:58,Home,196.86,In-Store,Male,28.0,11,Morning,0,Morning,1,1,1.0
+TXN_1103,CUST_066,4/02/2023 10:01,Electronics,246.64,In-Store,Male,28.0,10,Morning,1,Morning,2,2,1.0
+TXN_1036,CUST_066,5/02/2023 8:08,Electronics,211.1,In-Store,Male,28.0,8,Morning,1,Morning,3,3,1.0
+TXN_0062,CUST_066,17/02/2023 11:28,Clothing,59.68,Online ,Male,28.0,11,Morning,0, morning ,4,4,1.0
+TXN_0922,CUST_066,2/03/2023 9:20,Electronics,122.54,In-Store,Male,28.0,9,Morning,0,Morning,5,5,1.0
+TXN_0482,CUST_066,10/03/2023 10:16,Clothing,39.28,In-Store,Male,28.0,10,Morning,0,Morning,6,6,1.0
+TXN_1196,CUST_066,21/03/2023 8:50,Clothing,49.28,In-Store,Male,28.0,8,Morning,0,Morning,7,7,1.0
+TXN_0093,CUST_066,25/03/2023 8:10,Home,61.02,In-Store,Male,28.0,8,Morning,1,Morning,8,8,1.0
+TXN_0986,CUST_066,27/03/2023 11:11,Electronics,247.34,In-Store,M,28.0,11,Morning,0,Morning,9,9,1.0
+TXN_0869,CUST_066,19/05/2023 7:48,Home,168.89,In-Store,Male,28.0,7,Morning,0,Morning,10,10,1.0
+TXN_0947,CUST_066,27/05/2023 17:26,Home,226.14,In-Store,Male,28.0,17,Evening,1,Morning,11,11,1.0
+TXN_0141,CUST_066,12/06/2023 14:00,Electronics,,In Store,Male,28.0,14,Afternoon,0,Evening,11,12,0.916666667
+TXN_0018,CUST_066,19/06/2023 16:55,Grocery,84.17,In-Store,Male,28.0,16,Afternoon,0,Afternoon,11,13,0.846153846
+TXN_0555,CUST_067,27/01/2023 18:49,Electronics,145.66,In-Store,Male,44.0,18,Evening,0,Evening,0,1,0.0
+TXN_0910,CUST_067,7/02/2023 19:37,Grocery,205.45,In-Store,Male,44.0,19,Evening,0,Evening,0,2,0.0
+TXN_0903,CUST_067,13/03/2023 11:29,Home,118.49,In-Store,Male,44.0,11,Morning,0,Evening,0,3,0.0
+TXN_0247,CUST_067,24/03/2023 8:25,Home,209.8,Online,Male,44.0,8,Morning ,0,Morning,1,4,0.25
+TXN_0662,CUST_067,29/03/2023 13:45,Grocery,64.39,Online,Male,44.0,13,Afternoon,0, morning ,2,5,0.4
+TXN_1162,CUST_067,25/06/2023 15:12,Grocery,141.03,In-Store,Male,44.0,15,Afternoon,1,Afternoon,2,6,0.333333333
+TXN_0158,CUST_068,5/01/2023 7:40,Clothing,242.04,In-Store,Female,36.0,7,Morning,0,Morning,1,1,1.0
+TXN_1136,CUST_068,18/01/2023 14:01,Grocery,179.14,In-Store,Female,36.0,14,Afternoon,0,Morning,2,2,1.0
+TXN_0955,CUST_068,27/01/2023 10:11,Home,155.53,In-Store,Female,36.0,10,Morning,0,Afternoon,2,3,0.666666667
+TXN_0896,CUST_068,28/01/2023 9:12,Home,70.42,In-Store,Female,36.0,9,Morning,1,Morning,3,4,0.75
+TXN_0976,CUST_068,30/01/2023 7:51,Electronics,104.98,In-Store,Female,36.0,7,Morning,0,Morning,4,5,0.8
+TXN_0999,CUST_068,12/02/2023 15:45,Grocery,98.68,In-Store,Female,36.0,15,Afternoon,1,Morning,5,6,0.833333333
+TXN_0420,CUST_068,12/03/2023 10:06,Home,225.44,In-Store,Female,36.0,10,Morning,1,Afternoon,5,7,0.714285714
+TXN_0576,CUST_068,30/04/2023 7:17,Home,49.08,In-Store,Female,36.0,7,Morning,1,Morning,6,8,0.75
+TXN_0660,CUST_068,1/05/2023 8:06,Clothing,215.01,In-Store,Female,36.0,8,Morning,0,Morning,7,9,0.777777778
+TXN_0961,CUST_068,7/05/2023 11:07,Clothing,24.08,instore,Female,36.0,11,Morning,1,Morning,8,10,0.8
+TXN_0562,CUST_068,7/05/2023 12:19,Home,73.05,In-Store,Female,36.0,12,Afternoon,1,Morning,9,11,0.818181818
+TXN_0776,CUST_068,11/05/2023 12:17,Grocery,58.42,In-Store,Female,36.0,12,Afternoon,0,Afternoon,9,12,0.75
+TXN_0538,CUST_068,28/05/2023 10:13,Clothing,249.21,In-Store,Female,36.0,10,Morning ,1,Afternoon,9,13,0.692307692
+TXN_0493,CUST_068,30/05/2023 16:43,Clothing,209.29,In-Store,Female,36.0,16, afternoon,0,Morning,10,14,0.714285714
+TXN_0438,CUST_068,13/06/2023 8:34,Grocery,101.1,In-Store,Female,36.0,8,Morning,0,Afternoon,10,15,0.666666667
+TXN_0035,CUST_068,17/06/2023 11:38,Clothing,209.14,In-Store,Female,36.0,11,Morning,1,Morning,11,16,0.6875
+TXN_0283,CUST_068,29/06/2023 9:41,Electronics,233.09,In-Store,female,36.0,9,Morning,0,Morning,12,17,0.705882353
+TXN_0802,CUST_068,30/06/2023 8:31,Electronics,55.89,In-Store,Female,36.0,8,Morning,0,Morning,13,18,0.722222222
+TXN_1072,CUST_069,5/04/2023 15:13,Grocery,207.29,In-Store,Female,,15,Afternoon,0,Morning,1,1,1.0
+TXN_0466,CUST_069,12/04/2023 15:25,Grocery,36.57,Online,Female,24.0,15,Afternoon,0,Afternoon,1,2,0.5
+TXN_0465,CUST_069,16/04/2023 15:38,Clothing,237.7,Online,Female,24.0,15,Afternoon,1,Afternoon,1,3,0.333333333
+TXN_0253,CUST_069,20/04/2023 13:26,Clothing,111.1,Online,Female,24.0,13,Afternoon,0,Afternoon,1,4,0.25
+TXN_1052,CUST_069,15/05/2023 18:05,Home,31.3,In-Store,Female,24.0,18,Evening,0,Afternoon,1,5,0.2
+TXN_0057,CUST_069,19/05/2023 9:05,Grocery,138.0,In-Store,Female,24.0,9,Morning ,0,Evening,1,6,0.166666667
+TXN_0754,CUST_069,24/05/2023 7:25,Clothing,36.96,In-Store,Female,24.0,7,Morning,0,Morning,2,7,0.285714286
+TXN_0872,CUST_069,30/05/2023 9:43,Home,194.32,Online,Female,24.0,9,Morning,0,Morning,3,8,0.375
+TXN_0313,CUST_069,20/06/2023 17:06,Grocery,123.49,Online,Female,24.0,17,Evening,0,Morning,4,9,
+TXN_0129,CUST_069,24/06/2023 15:33,Clothing,139.19,In-Store,Female,24.0,15,Afternoon,1,Evening,4,10,0.4
+TXN_0153,CUST_070,8/01/2023 7:16,Clothing,124.46,Online,Male,28.0,7,Morning,1,Morning,1,1,1.0
+TXN_0354,CUST_070,13/01/2023 11:30,Home,154.18,In-Store,Male,28.0,11,Morning,0,Morning,2,2,1.0
+TXN_0975,CUST_070,23/02/2023 13:36,Clothing,241.78,In-Store,Male,28.0,13, afternoon,0,Morning,3,3,1.0
+TXN_0789,CUST_070,24/03/2023 13:11,Home,232.65,In-Store,Male,28.0,13,Afternoon,0,Afternoon,3,4,0.75
+TXN_0226,CUST_070,8/04/2023 10:36,Grocery,14.5,In-Store,Male,28.0,10,Morning ,1,Afternoon,3,5,0.6
+TXN_0346,CUST_070,15/04/2023 22:36,Home,23.75,Online,male,28.0,22,Evening,1,Morning,4,6,0.666666667
+TXN_0485,CUST_070,26/04/2023 15:16,Grocery,155.0,In-Store,Male,28.0,15,Afternoon,0,Evening,4,7,0.571428571
+TXN_0892,CUST_070,18/05/2023 16:19,Grocery,97.1,In-Store,Male,28.0,16,Afternoon,0,Afternoon,4,8,0.5
+TXN_0600,CUST_070,1/06/2023 14:17,Clothing,100.53,In-Store,Male,28.0,14,Afternoon,0,Afternoon,4,9,0.444444444
+TXN_0766,CUST_070,12/06/2023 9:28,Grocery,201.52,Online,Male,28.0,9,Morning,0,Afternoon,4,10,0.4
+TXN_0833,CUST_071,25/03/2023 8:52,Grocery,153.03,In-Store,Male,60.0,8,Morning,1,Evening,0,1,0.0
+TXN_0844,CUST_071,31/03/2023 9:35,Home,135.86,In-Store,male,60.0,9,Morning,0,Morning,1,2,0.5
+TXN_0396,CUST_071,11/04/2023 11:40,Home,37.59,In-Store,male,60.0,11,Morning,0,Morning,2,3,0.666666667
+TXN_0406,CUST_071,18/04/2023 18:57,Clothing,171.8,In-Store,Male,60.0,18,Evening,0,Morning,3,4,0.75
+TXN_0599,CUST_071,15/05/2023 9:35,Grocery,243.0,In-Store,Male,60.0,9,Morning,0,Evening,3,5,0.6
+TXN_0785,CUST_071,4/06/2023 7:05,Electronics,84.86,In-Store,Male,60.0,7,Morning,1,Morning,4,6,0.666666667
+TXN_0462,CUST_071,9/06/2023 7:51,Electronics,150.2,In-Store,Male,60.0,7,Morning,0,Morning,5,7,0.714285714
+TXN_1007,CUST_072,8/01/2023 9:36,Electronics,150.85,In-Store,Male,41.0,9,Morning,1,Evening,0,1,0.0
+TXN_0340,CUST_072,27/01/2023 10:24,Electronics,214.32,In-Store,Male,41.0,10,Morning,0,Morning,1,2,0.5
+TXN_0648,CUST_072,12/02/2023 22:01,Home,125.16,In-Store,Male,41.0,22,Evening,1,Morning,2,3,0.666666667
+TXN_0075,CUST_072,14/02/2023 16:38,Grocery,116.05,In-Store,Male,41.0,16,Afternoon,0,Evening,2,4,0.5
+TXN_0679,CUST_072,1/03/2023 11:14,Electronics,140.44,Online,Male,41.0,11,Morning,0,Afternoon,2,5,0.4
+TXN_1012,CUST_072,10/03/2023 7:10,Clothing,165.88,In-Store,Male,41.0,7,Morning,0,Morning,3,6,0.5
+TXN_0290,CUST_072,29/03/2023 21:43,Grocery,74.52,In-Store,Male,41.0,21,Evening,0,Morning,4,7,0.571428571
+TXN_0972,CUST_072,9/04/2023 16:24,Clothing,132.11,Online,Male,41.0,16,Afternoon,1,Evening,4,8,0.5
+TXN_0708,CUST_072,14/04/2023 11:43,Electronics,221.12,Online,Male,41.0,11,Morning,0,Afternoon,4,9,0.444444444
+TXN_0963,CUST_072,2/05/2023 19:10,Clothing,110.68,In-Store,Male,41.0,19,Evening,0,Morning,5,10,0.5
+TXN_0404,CUST_072,6/05/2023 14:06,Grocery,144.25,In-Store,Male,41.0,14,Afternoon,1,Evening,5,11,0.454545455
+TXN_0241,CUST_072,20/05/2023 19:01,Grocery,86.89,Online,Male,41.0,19,Evening,1,Afternoon,5,12,0.416666667
+TXN_0962,CUST_072,18/06/2023 9:46,Electronics,28.45,Online,Male,41.0,9,Morning,1,Evening,5,13,0.384615385
+TXN_0416,CUST_073,16/01/2023 11:23,Electronics,227.15,Online,Male,42.0,11,Morning,0,Evening,0,1,0.0
+TXN_1198,CUST_073,20/01/2023 8:23,Clothing,246.35,Online,Male,42.0,8,Morning,0,Morning,1,2,0.5
+TXN_0095,CUST_073,20/01/2023 23:32,Grocery,220.44,Online,Male,42.0,23,Evening,0,Morning,2,3,0.666666667
+TXN_0329,CUST_073,18/02/2023 18:13,Electronics,12.16,Online,Male,42.0,18,Evening,1,Evening,2,4,0.5
+TXN_0114,CUST_073,26/02/2023 22:31,Electronics,49.97,Online,Male,42.0,22,Evening,1,Evening,2,5,0.4
+TXN_0821,CUST_073,27/02/2023 17:26,Electronics,111.4,instore,Male,42.0,17,Evening,0,Evening,2,6,0.333333333
+TXN_0885,CUST_073,26/03/2023 11:05,Electronics,123.28,Online,Male,42.0,11,Morning,1,Evening,2,7,0.285714286
+TXN_0784,CUST_073,6/04/2023 9:27,Clothing,224.89,Online,Male,42.0,9,Morning ,0, morning ,3,8,0.375
+TXN_0389,CUST_073,9/04/2023 20:50,Electronics,42.52,instore,Male,42.0,20,Evening,1,Morning,4,9,0.444444444
+TXN_0745,CUST_073,16/05/2023 20:03,Electronics,160.34,Online,Male,42.0,20,Evening,0,Evening,4,10,0.4
+TXN_0029,CUST_073,29/05/2023 23:42,Grocery,33.32,Online,Male,42.0,23,Evening,0,Evening,4,11,0.363636364
+TXN_0475,CUST_073,6/06/2023 18:28,Electronics,124.49,Online,Male,42.0,18,Evening,0,Evening,4,12,0.333333333
+TXN_0055,CUST_074,23/02/2023 12:10,Grocery,103.76,In-Store,Male,45.0,12,Afternoon,0,Morning,1,1,1.0
+TXN_0832,CUST_074,3/03/2023 9:36,Electronics,27.98,In-Store,Male,45.0,9,Morning,0,Afternoon,1,2,0.5
+TXN_1117,CUST_074,17/03/2023 17:49,Clothing,176.95,In-Store,Male,45.0,17,Evening,0,Morning,2,3,0.666666667
+TXN_0267,CUST_074,25/03/2023 10:22,Home,244.85,In-Store,Male,45.0,10,Morning,1,Evening,2,4,0.5
+TXN_0654,CUST_074,16/04/2023 12:23,Grocery,12.05,In-Store,Male,45.0,12,Afternoon,1,Morning,3,5,0.6
+TXN_0951,CUST_074,20/04/2023 9:36,Electronics,226.18,In-Store,Male,45.0,9,Morning,0,Afternoon,3,6,0.5
+TXN_0978,CUST_074,7/05/2023 9:36,Grocery,190.73,In-Store,Male,45.0,9,Morning,1,Morning,4,7,0.571428571
+TXN_1085,CUST_074,6/06/2023 7:46,Clothing,116.13,In-Store,Male,45.0,7,Morning ,0,Morning,5,8,0.625
+TXN_0324,CUST_074,10/06/2023 10:37,Clothing,222.01,In-Store,Male,45.0,10,Morning,1,Morning,6,9,0.666666667
+TXN_0515,CUST_075,20/01/2023 18:08,Home,243.65,In-Store,Male,42.0,18,Evening,0,Evening,0,1,0.0
+TXN_1049,CUST_075,5/03/2023 21:50,Home,224.39,Online,M,42.0,21,Evening,1,Evening,0,2,0.0
+TXN_0383,CUST_075,8/03/2023 13:51,Grocery,54.8,In-Store, Male,42.0,13,Afternoon,0,Evening,0,3,0.0
+TXN_1153,CUST_075,13/04/2023 21:37,Clothing,133.69,Online , Male,,21,Evening,0,Afternoon,0,4,0.0
+TXN_1191,CUST_075,20/04/2023 17:20,Clothing,249.15,In-Store,Male,42.0,17,Evening,0,Evening,0,5,0.0
+TXN_0987,CUST_075,26/04/2023 11:13,Electronics,142.27,Online ,Male,42.0,11,Morning,0,Evening,0,6,0.0
+TXN_0270,CUST_076,20/01/2023 8:50,Electronics,213.86,Online,Female,25.0,8,Morning,0,Evening,0,1,0.0
+TXN_0934,CUST_076,21/01/2023 23:06,Grocery,243.54,Online,Female,25.0,23,Evening,1,Morning,1,2,0.5
+TXN_0616,CUST_076,26/01/2023 20:48,Home,77.75,Online,Female,25.0,20,Evening,0,Evening,1,3,0.333333333
+TXN_0582,CUST_076,1/02/2023 22:08,Electronics,155.73,Online ,Female,25.0,22,Evening,0,Evening,1,4,0.25
+TXN_0073,CUST_076,9/02/2023 23:58,Grocery,192.26,Online,Female,25.0,23,Evening,0,Evening,1,5,0.2
+TXN_0197,CUST_076,10/02/2023 22:10,Home,223.02,Online,Female,25.0,22,Evening,0,Evening,1,6,0.166666667
+TXN_0030,CUST_076,8/03/2023 14:32,Electronics,220.82,Online,Female,25.0,14,Afternoon,0,Evening,1,7,0.142857143
+TXN_0691,CUST_076,20/04/2023 22:40,Electronics,88.86,Online,Female,25.0,22,Evening,0,Afternoon,1,8,0.125
+TXN_1019,CUST_076,14/05/2023 13:56,Grocery,193.41,Online,female,25.0,13,Afternoon,1,Evening,1,9,0.111111111
+TXN_0950,CUST_076,16/05/2023 18:35,Clothing,152.27,Online,Female,25.0,18,Evening,0,Afternoon,1,10,0.1
+TXN_0645,CUST_076,17/05/2023 21:07,Electronics,54.23,Online,Female,25.0,21,Evening,0,Evening,1,11,
+TXN_0479,CUST_076,12/06/2023 21:29,Electronics,161.96,Online,Female,25.0,21,Evening,0,Evening,1,12,0.083333333
+TXN_0246,CUST_076,14/06/2023 15:31,Clothing,87.53, online,Female,25.0,15,Afternoon,0,Evening,1,13,0.076923077
+TXN_1026,CUST_077,2/03/2023 11:19,Electronics,183.69,In-Store,Male,65.0,11,Morning,0,Morning,1,1,1.0
+TXN_0212,CUST_077,7/03/2023 10:51,Electronics,27.35,In-Store,Male,65.0,10,Morning,0,Morning,2,2,1.0
+TXN_0405,CUST_077,12/03/2023 7:57,Home,43.36,instore,Male,65.0,7,Morning,1,Morning,3,3,1.0
+TXN_1027,CUST_077,13/03/2023 15:06,Grocery,135.93,In-Store,Male,65.0,15,Afternoon,0, morning ,4,4,1.0
+TXN_0552,CUST_077,19/03/2023 7:46,Grocery,165.28,In-Store,Male,65.0,7,Morning,1,Afternoon,4,5,0.8
+TXN_0401,CUST_077,10/04/2023 10:14,Clothing,21.42,In-Store,male,65.0,10,Morning,0,Morning,5,6,0.833333333
+TXN_0615,CUST_077,7/05/2023 11:07,Clothing,36.41,In-Store,Male,65.0,11,Morning,1,Morning,6,7,0.857142857
+TXN_0366,CUST_077,15/05/2023 10:36,Electronics,85.4,In-Store,Male,65.0,10,Morning,0,Morning,7,8,0.875
+TXN_0307,CUST_077,27/05/2023 10:37,Grocery,179.8,In-Store,Male,65.0,10,Morning,1,Morning,8,9,0.888888889
+TXN_0361,CUST_078,18/01/2023 19:02,Grocery,16.29,Online,Male,52.0,19,Evening,0,Evening,0,1,0.0
+TXN_1171,CUST_078,22/01/2023 18:23,Electronics,34.78,Online,Male,52.0,18,Evening,1,Evening,0,2,0.0
+TXN_0303,CUST_078,29/01/2023 23:05,Grocery,228.62,Online,Male,52.0,23,Evening,1,Evening,0,3,0.0
+TXN_0809,CUST_078,20/02/2023 23:09,Clothing,110.3,Online,Male,52.0,23,Evening,0,,0,4,0.0
+TXN_0943,CUST_078,13/03/2023 14:42,Grocery,140.95,Online,Male,52.0,14,Afternoon,0,Evening,0,5,0.0
+TXN_0260,CUST_078,18/03/2023 18:30,Grocery,138.46,Online,Male,52.0,18,Evening,1,Afternoon,0,6,0.0
+TXN_0448,CUST_078,19/03/2023 14:37,Electronics,213.45,Online,Male,52.0,14,Afternoon,1,Evening,0,7,0.0
+TXN_0118,CUST_078,19/03/2023 18:57,Electronics,73.75,Online,Male,52.0,18,Evening,1,Afternoon,0,8,0.0
+TXN_1129,CUST_078,5/04/2023 18:25,Grocery,94.96,Online,Male,52.0,18,Evening,0,Evening,0,9,0.0
+TXN_0669,CUST_078,18/04/2023 22:25,Clothing,167.77,Online ,Male,52.0,22,Evening,0,Evening,0,10,0.0
+TXN_0793,CUST_078,6/05/2023 12:50,Electronics,12.57,Online,Male,52.0,12,Afternoon,1,Evening,0,11,0.0
+TXN_1124,CUST_078,3/06/2023 8:15,Electronics,13.52,Online,Male,52.0,8,Morning,1,Afternoon,0,12,0.0
+TXN_0635,CUST_078,4/06/2023 23:12,Home,173.75,Online,Male,52.0,23,Evening,1,Morning,1,13,0.076923077
+TXN_1180,CUST_078,20/06/2023 16:10,Clothing,213.16,Online,M,,16,Afternoon,0,Evening,1,14,0.071428571
+TXN_0541,CUST_079,3/05/2023 17:01,Home,39.56,Online,Female,64.0,17,Evening,0,Evening,0,1,0.0
+TXN_0180,CUST_079,5/05/2023 20:31,Home,194.01,Online,Female,64.0,20,Evening,0,Evening,0,2,0.0
+TXN_0886,CUST_079,12/05/2023 21:25,Grocery,136.16,Online,Female,64.0,21,Evening,0,Evening,0,3,0.0
+TXN_0372,CUST_079,31/05/2023 20:30,Home,181.26,Online ,Female,64.0,20,Evening,0,Evening,0,4,0.0
+TXN_0948,CUST_080,13/02/2023 19:57,Clothing,61.96,Online,Male,62.0,19,Evening,0,Evening,0,1,0.0
+TXN_0907,CUST_080,15/02/2023 23:02,Home,197.03,Online,Male,62.0,23,Evening,0,Evening,0,2,0.0
+TXN_0043,CUST_080,15/02/2023 23:22,Clothing,17.15,Online,Male,62.0,23,Evening,0,Evening,0,3,0.0
+TXN_0995,CUST_080,22/02/2023 15:31,Clothing,238.18,Online,Male,62.0,15,Afternoon,0,Evening,0,4,0.0
+TXN_0233,CUST_080,24/02/2023 20:54,Home,165.46,Online,Male,62.0,20,Evening,0,Afternoon,0,5,0.0
+TXN_0415,CUST_080,7/04/2023 13:09,Grocery,171.39,Online,male,62.0,13,Afternoon,0,Evening,0,6,0.0
+TXN_0931,CUST_080,14/04/2023 20:49,Electronics,242.48,Online ,Male,62.0,20,Evening,0,Afternoon,0,7,0.0
+TXN_0826,CUST_080,21/04/2023 21:44,Clothing,212.23,Online,Male,62.0,21,Evening,0,Evening,0,8,0.0
+TXN_0584,CUST_080,26/04/2023 23:01,Clothing,29.36,Online,Male,62.0,23,Evening,0,Evening,0,9,0.0
+TXN_0719,CUST_080,1/05/2023 21:00,Home,142.17,Online,M,62.0,21,Evening,0,Evening,0,10,0.0
+TXN_0684,CUST_080,26/05/2023 23:11,Clothing,221.23,Online,Male,62.0,23,Evening,0,Evening,0,11,0.0
+TXN_0261,CUST_080,10/06/2023 18:24,Home,245.87,Online,Male,62.0,18,Evening,1,Evening,0,12,0.0
+TXN_0621,CUST_080,18/06/2023 18:21,Grocery,62.66,Online,Male,62.0,18,Evening,1,Evening,0,13,0.0
+TXN_0818,CUST_080,22/06/2023 20:41,Clothing,174.62,Online,Male,62.0,20,Evening,0,Evening,0,14,0.0
+TXN_0049,CUST_081,18/01/2023 18:44,Home,243.17,Online,F,71.0,18,Evening,0,Evening,0,1,0.0
+TXN_1134,CUST_081,18/01/2023 23:03,Home,140.78,Online,Female,71.0,23,Evening,0,Evening,0,2,0.0
+TXN_0590,CUST_081,30/01/2023 17:23,Electronics,225.03,Online,Female,71.0,17,Evening,0,Evening,0,3,0.0
+TXN_1001,CUST_081,14/02/2023 21:38,Clothing,31.0,Online,Female,71.0,21,Evening,0,Evening,0,4,0.0
+TXN_0295,CUST_081,21/02/2023 9:03,Clothing,197.19,Online,Female,71.0,9,Morning ,0,Evening,0,5,0.0
+TXN_0854,CUST_081,23/02/2023 17:46,Grocery,44.27,Online,Female,71.0,17,Evening,0,Morning,1,6,0.166666667
+TXN_0807,CUST_081,31/03/2023 19:10,Grocery,155.35,Online,Female,71.0,19,Evening,0,Evening,1,7,0.142857143
+TXN_0221,CUST_081,5/05/2023 8:30,Clothing,83.0,Online,Female,71.0,8,Morning ,0,Evening,1,8,0.125
+TXN_0658,CUST_081,12/05/2023 21:06,Electronics,121.09,Online,female,17.0,21,Evening,0,Morning,2,9,0.222222222
+TXN_0148,CUST_081,22/05/2023 22:46,Grocery,207.17,Online,Female,71.0,22,Evening,0,Evening,2,10,0.2
+TXN_0915,CUST_081,3/06/2023 19:01,Home,69.28,Online,Female,71.0,19,Evening,1,Evening,2,11,0.181818182
+TXN_0039,CUST_082,9/01/2023 12:50,Grocery,154.46,In-Store,Male,68.0,12,Afternoon,0,Morning,1,1,1.0
+TXN_0426,CUST_082,11/01/2023 8:36,Electronics,141.9,In-Store,Male,68.0,8,Morning,0,Afternoon,1,2,0.5
+TXN_0817,CUST_082,16/01/2023 8:44,Electronics,140.65,In-Store,Male,68.0,8,Morning,0,Morning,2,3,0.666666667
+TXN_0693,CUST_082,16/01/2023 11:15,Clothing,170.73,In-Store,Male,68.0,11,Morning,0,Morning,3,4,0.75
+TXN_0703,CUST_082,18/01/2023 10:22,Clothing,224.19,In-Store,Male,68.0,10,Morning,0,Morning,4,5,0.8
+TXN_0549,CUST_082,2/02/2023 14:44,Clothing,155.11,In-Store,male,68.0,14,Afternoon,0, morning ,5,6,0.833333333
+TXN_0710,CUST_082,6/02/2023 11:24,Electronics,155.17,In-Store,Male,68.0,11,Morning,0,Afternoon,5,7,0.714285714
+TXN_0086,CUST_082,13/02/2023 7:00,Grocery,,In-Store, Male,68.0,7,Morning,0,Morning,6,8,0.75
+TXN_0204,CUST_082,15/02/2023 8:15,Electronics,184.89,In-Store,Male,68.0,8,Morning,0,Morning,7,9,0.777777778
+TXN_0124,CUST_082,1/05/2023 16:29,Grocery,186.59,In-Store,Male,68.0,16,Afternoon,0,Morning,8,10,0.8
+TXN_0571,CUST_082,18/06/2023 17:27,Electronics,127.91,In-Store,Male,68.0,17,Evening,1,Afternoon,8,11,0.727272727
+TXN_0386,CUST_083,23/01/2023 9:50,Clothing,41.12,In-Store, Male,36.0,9,Morning,0,Morning,1,1,1.0
+TXN_0574,CUST_083,30/01/2023 10:52,Clothing,159.95,In-Store,Male,36.0,10,Morning,0,Morning,2,2,1.0
+TXN_1062,CUST_083,7/02/2023 8:13,Home,36.93,In-Store,Male,36.0,8,Morning,0,Morning,3,3,1.0
+TXN_0926,CUST_083,14/03/2023 14:45,Grocery,116.44,In-Store,Male,36.0,14,Afternoon,0,Morning,4,4,1.0
+TXN_0935,CUST_083,28/03/2023 7:29,Electronics,140.16,In-Store,M,36.0,7,Morning,0,,4,5,0.8
+TXN_0080,CUST_083,5/04/2023 15:00,Electronics,153.12,In-Store,Male,36.0,15,Afternoon,0,Morning,5,6,0.833333333
+TXN_0163,CUST_083,21/04/2023 15:27,Home,130.22,In-Store,Male,36.0,15,Afternoon,0,Afternoon ,5,7,0.714285714
+TXN_0499,CUST_083,25/04/2023 8:20,Grocery,237.91,In-Store,Male,36.0,8,Morning,0,Afternoon,5,8,0.625
+TXN_0946,CUST_083,2/05/2023 11:20,Clothing,135.75,In-Store,Male,-1.0,11,Morning,0,Morning,6,9,0.666666667
+TXN_0756,CUST_083,11/06/2023 9:47,Electronics,154.06,In-Store,Male,36.0,9,Morning,1,Morning,7,10,0.7
+TXN_0751,CUST_083,22/06/2023 15:14,Grocery,57.2,In-Store, Male,,15,Afternoon,0,Morning,8,11,0.727272727
+TXN_0364,CUST_083,25/06/2023 18:08,Electronics,189.87,In-Store,Male,36.0,18,Evening,1,Afternoon,8,12,0.666666667
+TXN_0344,CUST_084,28/01/2023 7:05,Home,173.23,Online, Female ,33.0,7,Morning,1,Evening,0,1,0.0
+TXN_0292,CUST_084,4/02/2023 10:20,Grocery,222.38,Online,Female,33.0,10,Morning,1,Morning,1,2,0.5
+TXN_0825,CUST_084,9/02/2023 10:22,Electronics,215.68,In-Store,Female,33.0,10,Morning ,0,Morning,2,3,0.666666667
+TXN_0905,CUST_084,24/02/2023 18:42,Home,24.0,In-Store,Female,33.0,18,Evening,0,Morning,3,4,0.75
+TXN_1028,CUST_084,24/02/2023 21:55,Clothing,30.59,In-Store,Female,33.0,21,Evening,0,Evening,3,5,0.6
+TXN_0315,CUST_084,13/03/2023 13:38,Grocery,167.14,Online,Female,33.0,13,Afternoon,0,Evening,3,6,0.5
+TXN_1174,CUST_084,14/03/2023 9:23,Clothing,95.1,Online,Female,33.0,9,Morning,0,Afternoon,3,7,0.428571429
+TXN_1177,CUST_084,1/04/2023 18:11,Grocery,90.06,Online,Female,33.0,18,Evening,1,Morning,4,8,0.5
+TXN_0223,CUST_084,2/05/2023 15:38,Grocery,140.91,In-Store,Female,33.0,15,Afternoon,0,Evening,4,9,0.444444444
+TXN_0716,CUST_084,8/05/2023 22:11,Home,230.44,In-Store,Female,33.0,22,Evening,0,Afternoon,4,10,0.4
+TXN_0369,CUST_084,12/05/2023 18:10,Grocery,66.44,In-Store,Female,33.0,18,Evening,0,Evening,4,11,0.363636364
+TXN_0394,CUST_085,21/01/2023 18:29,Clothing,188.22,In-Store,Female,61.0,18,Evening,1,Morning,1,1,1.0
+TXN_0920,CUST_085,27/01/2023 9:25,Grocery,87.21,In-Store,Female,61.0,9,Morning,0,Evening,1,2,0.5
+TXN_0183,CUST_085,1/02/2023 9:41,Clothing,168.24,In-Store,Female,61.0,9,Morning,0,Morning,2,3,0.666666667
+TXN_0899,CUST_085,18/02/2023 11:54,Home,232.69,In-Store,Female,61.0,11,Morning,1,Morning,3,4,0.75
+TXN_0160,CUST_085,9/03/2023 8:38,Clothing,101.29,In-Store,Female,61.0,8,Morning,0,Morning,4,5,0.8
+TXN_0193,CUST_085,29/03/2023 11:51,Home,90.48,In Store,Female,61.0,11,Morning,0, morning ,5,6,
+TXN_0701,CUST_085,22/04/2023 11:07,Home,44.31,In-Store,Female,61.0,11,Morning,1,Morning,6,7,0.857142857
+TXN_1120,CUST_085,26/04/2023 18:12,Grocery,104.37,In-Store,Female,61.0,18,Evening,0,Morning,7,8,0.875
+TXN_0941,CUST_085,27/04/2023 16:01,Home,24.36,In-Store,F,61.0,16,Afternoon,0,Evening,7,9,0.777777778
+TXN_0748,CUST_085,12/06/2023 14:39,Home,160.7,In-Store,Female,61.0,14,Afternoon,0,Afternoon,7,10,0.7
+TXN_0440,CUST_086,26/02/2023 18:10,Home,108.12,In Store,Female,61.0,18,Evening,1,Morning,1,1,1.0
+TXN_0851,CUST_086,7/03/2023 16:58,Grocery,17.46,In-Store,Female,61.0,16,Afternoon,0,Evening,1,2,0.5
+TXN_1033,CUST_086,14/03/2023 7:09,Grocery,249.88, online,Female,61.0,7,Morning,0,Afternoon,1,3,0.333333333
+TXN_0144,CUST_086,22/03/2023 7:13,Electronics,59.22,In-Store,Female,61.0,7,Morning,0,Morning,2,4,0.5
+TXN_0694,CUST_086,3/04/2023 18:31,Electronics,78.98,In-Store,Female,61.0,18,Evening,0,Morning,3,5,0.6
+TXN_0626,CUST_086,4/04/2023 10:33,Home,174.86,In-Store,female,61.0,10,Morning,0,Evening,3,6,0.5
+TXN_0339,CUST_086,30/04/2023 11:39,Grocery,235.09,In-Store,Female,61.0,11,Morning,1,Morning,4,7,0.571428571
+TXN_0873,CUST_086,21/05/2023 15:19,Home,76.42,In-Store,Female,61.0,15,Afternoon,1,Morning,5,8,0.625
+TXN_0231,CUST_086,24/06/2023 8:09,Clothing,10.38,In-Store,Female,61.0,8,Morning,1,Afternoon,5,9,0.555555556
+TXN_0091,CUST_087,18/02/2023 12:04,Home,181.08,Online,Male,71.0,12,Afternoon,1,Evening,0,1,0.0
+TXN_1046,CUST_087,27/02/2023 12:25,Electronics,217.2,Online,Male,71.0,12,Afternoon,0,Afternoon,0,2,0.0
+TXN_0170,CUST_087,29/03/2023 18:07,Clothing,229.79,Online,Male,71.0,18,Evening,0,Afternoon,0,3,0.0
+TXN_0874,CUST_087,14/05/2023 18:48,Grocery,117.14,Online,Male,71.0,18,Evening,1,Evening,0,4,0.0
+TXN_0491,CUST_087,25/05/2023 16:10,Home,230.11,Online, Male,71.0,16,Afternoon,0,evening,0,5,0.0
+TXN_1150,CUST_087,3/06/2023 22:16,Grocery,92.95,Online,Male,71.0,22,Evening,1,Afternoon,0,6,0.0
+TXN_0810,CUST_088,18/01/2023 10:40,Grocery,224.73,In-Store,Male,64.0,10,Morning,0,Morning,1,1,1.0
+TXN_1130,CUST_088,26/02/2023 9:38,Electronics,172.02,In-Store,Male,64.0,9,Morning,1,Morning,2,2,1.0
+TXN_0412,CUST_088,10/03/2023 15:59,Home,25.52,In-Store,Male,64.0,15,Afternoon,0,Morning,3,3,1.0
+TXN_0572,CUST_088,20/03/2023 9:40,Home,209.88,In-Store,Male,64.0,9,Morning,0,Afternoon,3,4,0.75
+TXN_0382,CUST_088,4/04/2023 8:05,Clothing,249.23,instore,Male,64.0,8,Morning,0,Morning,4,5,0.8
+TXN_1082,CUST_088,9/04/2023 10:10,Clothing,77.43,In-Store,Male,64.0,10,Morning,1,Morning,5,6,0.833333333
+TXN_1008,CUST_088,2/05/2023 10:37,Clothing,143.51,In-Store,Male,64.0,10,Morning,0,Morning,6,7,0.857142857
+TXN_0105,CUST_088,25/05/2023 8:14,Grocery,159.22,In-Store,Male,64.0,8,Morning,0,Morning,7,8,0.875
+TXN_0353,CUST_088,29/05/2023 8:55,Clothing,243.15,In-Store,Male,64.0,8,Morning,0,Morning,8,9,0.888888889
+TXN_0929,CUST_088,11/06/2023 11:17,Grocery,44.79,In-Store,Male,64.0,11,Morning,1,Morning,9,10,0.9
+TXN_0393,CUST_088,19/06/2023 11:05,Clothing,249.11,In Store,Male,64.0,11,Morning,0,Morning,10,11,0.909090909
+TXN_0005,CUST_088,26/06/2023 13:23,Grocery,47.47,In-Store,Male,64.0,13,Afternoon,0,Morning,11,12,0.916666667
+TXN_1065,CUST_089,8/02/2023 9:15,Electronics,228.25,Online,Male,120.0,9,Morning,0,Evening,0,1,0.0
+TXN_1148,CUST_089,23/02/2023 9:19,Electronics,22.57,Online,Male,25.0,9,Morning,0, morning ,1,2,0.5
+TXN_0411,CUST_089,2/03/2023 23:16,Home,64.89,Online,Male,25.0,23,Evening,0,Morning,2,3,0.666666667
+TXN_1069,CUST_089,11/03/2023 23:40,Home,67.19,Online,Male,25.0,23,Evening,1,Evening,2,4,0.5
+TXN_0687,CUST_089,19/03/2023 10:01,Clothing,115.43,Online,Male,25.0,10,Morning,1,Evening,2,5,0.4
+TXN_0259,CUST_089,4/06/2023 12:20,Home,28.21,instore,Male,25.0,12,Afternoon,1,Morning,3,6,0.5
+TXN_0185,CUST_090,13/01/2023 7:15,Home,31.9,In-Store,Male,34.0,7,Morning,0,Afternoon ,0,1,0.0
+TXN_1092,CUST_090,21/02/2023 9:45,Electronics,17.97,In-Store,male,34.0,9,Morning,0,Morning,1,2,0.5
+TXN_0502,CUST_090,13/03/2023 8:19,Electronics,169.31,In-Store,Male,34.0,8,Morning,0,Morning,2,3,0.666666667
+TXN_0206,CUST_090,18/03/2023 11:12,Electronics,241.34,In-Store,Male,34.0,11,Morning,1,Morning,3,4,0.75
+TXN_0159,CUST_090,7/04/2023 9:46,Clothing,139.77,In-Store,Male,34.0,9,Morning,0,Morning,4,5,0.8
+TXN_1006,CUST_090,15/04/2023 9:44,Home,21.75,In-Store,Male,34.0,9,Morning,1,Morning,5,6,0.833333333
+TXN_0445,CUST_090,30/04/2023 9:44,Electronics,225.06,In-Store,Male,34.0,9,Morning ,1,Morning,6,7,0.857142857
+TXN_0187,CUST_090,10/05/2023 7:09,Electronics,74.14,In-Store,Male,34.0,7,Morning,0,Morning,7,8,0.875
+TXN_0762,CUST_090,23/05/2023 11:34,Home,13.13,In-Store,Male,34.0,11,Morning ,0,Morning,8,9,0.888888889
+TXN_1023,CUST_090,17/06/2023 11:59,Electronics,148.74,In-Store,Male,34.0,11,Morning,1,Morning,9,10,0.9
+TXN_0251,CUST_091,11/01/2023 11:12,Clothing,55.82,In-Store,Female,29.0,11,Morning,0,Afternoon,0,1,0.0
+TXN_0890,CUST_091,23/01/2023 12:50,Electronics,198.61,In-Store,Female,29.0,12,Afternoon,0,Morning,1,2,0.5
+TXN_0098,CUST_091,2/02/2023 18:11,Grocery,145.36,In-Store,Female,29.0,18,Evening,0,Afternoon,1,3,0.333333333
+TXN_0362,CUST_091,10/02/2023 17:48,Home,32.64,Online,Female,29.0,17,Evening,0,Evening,1,4,0.25
+TXN_0501,CUST_091,24/03/2023 14:26,Clothing,148.57,In-Store,Female,29.0,14,Afternoon,0,Evening,1,5,0.2
+TXN_0019,CUST_091,28/04/2023 9:56,Home,208.19,Online,Female,29.0,9,Morning,0,Afternoon,1,6,0.166666667
+TXN_0730,CUST_091,1/05/2023 16:24,Home,43.84,In-Store,Female,29.0,16,Afternoon,0,Morning,2,7,0.285714286
+TXN_0666,CUST_091,2/05/2023 19:00,Grocery,48.44,In-Store,Female,29.0,19,Evening,0,Afternoon,2,8,0.25
+TXN_0178,CUST_091,4/05/2023 10:27,Grocery,125.99,Online,Female,29.0,10,Morning,0,Evening,2,9,0.222222222
+TXN_0633,CUST_091,25/05/2023 9:37,Clothing,217.41,In Store,Female,29.0,9,Morning,0,Morning,3,10,0.3
+TXN_1009,CUST_091,25/05/2023 11:23,Clothing,49.27,In-Store,female,29.0,11,Morning,0,Morning,4,11,0.363636364
+TXN_0822,CUST_091,25/05/2023 12:06,Clothing,225.44,In-Store,Female,29.0,12,Afternoon,0, morning ,5,12,0.416666667
+TXN_0820,CUST_091,28/05/2023 12:52,Home,162.91,In-Store,Female,29.0,12,Afternoon,1,Afternoon,5,13,0.384615385
+TXN_0478,CUST_091,19/06/2023 19:02,Home,149.07,In-Store,F,16.0,19,Evening,0,Afternoon ,5,14,0.357142857
+TXN_0799,CUST_092,4/01/2023 21:36,Electronics,10.62,In-Store,Male,63.0,21,Evening,0,Afternoon,0,1,0.0
+TXN_0614,CUST_092,5/01/2023 14:39,Grocery,199.4,Online,Male,63.0,14,Afternoon,0,Evening,0,2,0.0
+TXN_0282,CUST_092,7/01/2023 17:27,Home,95.66,In-Store,Male,63.0,17,Evening,1,Afternoon,0,3,0.0
+TXN_0434,CUST_092,18/01/2023 20:33,Electronics,25.15,In-Store,Male,63.0,20,Evening,0,Evening,0,4,0.0
+TXN_0399,CUST_092,20/01/2023 19:11,Home,129.57,In-Store,Male,63.0,19,Evening,0,Evening,0,5,0.0
+TXN_0467,CUST_092,22/02/2023 15:37,Grocery,30.98,instore,Male,63.0,15,Afternoon,0,Evening,0,6,0.0
+TXN_0257,CUST_092,5/03/2023 10:55,Home,143.13,Online, Male,63.0,10,Morning ,1,Afternoon,0,7,0.0
+TXN_0777,CUST_092,13/03/2023 9:12,Home,98.01,In-Store,Male,63.0,9,Morning,0,Morning,1,8,0.125
+TXN_0969,CUST_092,4/04/2023 9:08,Grocery,119.1,Online ,male,63.0,9,Morning,0,Morning,2,9,0.222222222
+TXN_0906,CUST_092,18/04/2023 12:03,Clothing,141.33,In-Store,Male,63.0,12, afternoon,0,Morning,3,10,0.3
+TXN_1133,CUST_092,18/04/2023 20:48,Grocery,169.14,In-Store,Male,63.0,20,Evening,0,Afternoon,3,11,0.272727273
+TXN_1132,CUST_092,21/04/2023 9:41,Home,59.8,In-Store,Male,63.0,9,Morning ,0,Evening,3,12,0.25
+TXN_0581,CUST_092,8/05/2023 14:36,Grocery,34.57,In-Store,Male,63.0,14,Afternoon,0,Morning,4,13,0.307692308
+TXN_0791,CUST_092,26/05/2023 7:48,Home,122.73,instore,Male,63.0,7,Morning,0,Afternoon,4,14,0.285714286
+TXN_0173,CUST_092,29/05/2023 19:55,Home,144.42,In-Store,Male,63.0,19,Evening,0,Morning,5,15,0.333333333
+TXN_0050,CUST_092,8/06/2023 11:41,Grocery,224.41,Online ,Male,63.0,11,Morning,0,Evening,5,16,0.3125
+TXN_0477,CUST_092,23/06/2023 13:54,Electronics,248.11,In-Store,Male,63.0,13,Afternoon,0,Morning,6,17,0.352941176
+TXN_0449,CUST_093,22/01/2023 7:27,Grocery,146.8,In-Store,Male,25.0,7,Morning,1,Morning,1,1,1.0
+TXN_1034,CUST_093,3/02/2023 8:41,Clothing,142.46,In-Store,Male,25.0,8,Morning,0,Morning,2,2,1.0
+TXN_0960,CUST_093,5/02/2023 10:04,Grocery,248.18,In-Store,Male,25.0,10,Morning,1,Morning,3,3,1.0
+TXN_0585,CUST_093,19/02/2023 8:25,Clothing,32.68,In-Store,Male,25.0,8,Morning,1,Morning,4,4,1.0
+TXN_1143,CUST_093,2/03/2023 7:57,Home,,In-Store,Male,25.0,7,Morning,0,Morning,5,5,1.0
+TXN_0228,CUST_093,18/03/2023 16:04,Clothing,102.58,In-Store,male,25.0,16,Afternoon,1,Morning,6,6,1.0
+TXN_0068,CUST_093,21/03/2023 11:09,Grocery,239.03,In-Store,Male,25.0,11,Morning,0,Afternoon,6,7,0.857142857
+TXN_0350,CUST_093,27/03/2023 17:39,Grocery,159.26,instore,Male,25.0,17,Evening,0,Morning,7,8,0.875
+TXN_1024,CUST_093,29/03/2023 7:45,Clothing,247.39,In-Store,Male,25.0,7,Morning,0,Evening,7,9,0.777777778
+TXN_0142,CUST_093,30/03/2023 9:16,Grocery,76.43,In-Store,Male,25.0,9,Morning,0, morning ,8,10,0.8
+TXN_0316,CUST_093,10/04/2023 10:26,Home,60.37,In-Store,Male,25.0,10,Morning,0,Morning,9,11,0.818181818
+TXN_0031,CUST_093,12/05/2023 7:40,Home,244.83,In-Store,Male,25.0,7,Morning ,0,Morning,10,12,0.833333333
+TXN_1151,CUST_093,18/05/2023 7:09,Home,211.49,In-Store,Male,25.0,7,Morning,0,Morning,11,13,0.846153846
+TXN_0579,CUST_093,29/05/2023 11:04,Electronics,183.08,In-Store,Male,25.0,11,Morning,0,Morning,12,14,0.857142857
+TXN_0813,CUST_094,21/02/2023 18:08,Grocery,85.9,Online,female,25.0,18,Evening,0,Evening,0,1,0.0
+TXN_0539,CUST_094,7/03/2023 23:13,Grocery,99.38,Online,Female,25.0,23,Evening,0,Evening,0,2,0.0
+TXN_0558,CUST_094,12/03/2023 21:10,Electronics,80.54,Online,Female,25.0,21,Evening,1,evening,0,3,0.0
+TXN_0895,CUST_094,16/03/2023 21:14,Electronics,46.69,Online,Female,25.0,21,Evening,0,Evening,0,4,0.0
+TXN_0856,CUST_094,22/03/2023 23:48,Home,211.26,Online, Female ,25.0,23,Evening,0,Evening,0,5,0.0
+TXN_0737,CUST_094,17/04/2023 13:09,Grocery,60.55,Online,Female,25.0,13,Afternoon,0,Evening,0,6,0.0
+TXN_0016,CUST_094,20/04/2023 18:31,Home,217.54,Online,Female,25.0,18,Evening,0,Afternoon,0,7,0.0
+TXN_0517,CUST_094,12/05/2023 22:50,Home,154.02,Online,Female,25.0,22,Evening,0,Evening,0,8,0.0
+TXN_0135,CUST_094,15/06/2023 11:48,Electronics,138.4,Online,Female,25.0,11,Morning,0,Evening,0,9,0.0
+TXN_0006,CUST_094,18/06/2023 13:00,Home,106.46,Online,Female,25.0,13, afternoon,1,Morning,1,10,0.1
+TXN_0560,CUST_094,21/06/2023 9:09,Electronics,127.82,Online,Female,25.0,9,Morning,0,Afternoon,1,11,0.090909091
+TXN_0026,CUST_094,28/06/2023 20:48,Electronics,23.37,Online,Female,25.0,20,Evening,0,Morning,2,12,0.166666667
+TXN_0398,CUST_095,24/01/2023 11:22,Clothing,165.83,In-Store,Female,22.0,11,Morning,0,Morning,1,1,1.0
+TXN_0613,CUST_095,5/02/2023 11:04,Home,204.36,In-Store,Female,22.0,11,Morning,1,Morning,2,2,1.0
+TXN_1156,CUST_095,12/03/2023 8:20,Home,72.19,In-Store,Female,22.0,8,Morning,1,Morning,3,3,1.0
+TXN_0774,CUST_095,25/03/2023 11:11,Clothing,14.56,In-Store,Female,22.0,11,Morning,1,Morning,4,4,1.0
+TXN_0741,CUST_095,27/03/2023 17:34,Grocery,75.66,In-Store,female,22.0,17,Evening,0,Morning,5,5,1.0
+TXN_0842,CUST_095,3/04/2023 9:47,Grocery,75.81, online,Female,22.0,9,Morning,0,Evening,5,6,0.833333333
+TXN_1029,CUST_095,4/05/2023 16:15,Grocery,171.65,In-Store,Female,22.0,16,Afternoon,0,Morning,6,7,0.857142857
+TXN_0606,CUST_095,20/05/2023 8:11,Grocery,31.44,In-Store,Female,22.0,8,Morning,1,Afternoon,6,8,0.75
+TXN_0460,CUST_095,28/05/2023 12:46,Clothing,106.45,In-Store,Female,22.0,12,Afternoon,1,Morning,7,9,0.777777778
+TXN_0911,CUST_095,31/05/2023 10:41,Grocery,37.8,In-Store,Female,22.0,10,Morning,0,Afternoon,7,10,0.7
+TXN_0787,CUST_095,8/06/2023 8:39,Electronics,35.28,In-Store,Female,22.0,8,Morning,0,Morning,8,11,0.727272727
+TXN_0444,CUST_095,19/06/2023 10:06,Grocery,91.0,In-Store,Female,22.0,10,Morning,0,Morning,9,12,0.75
+TXN_0634,CUST_095,29/06/2023 10:59,Electronics,139.7,In-Store,Female,22.0,10,Morning,0,Morning,10,13,0.769230769
+TXN_0944,CUST_096,8/01/2023 9:45,Clothing,249.64,In-Store,Female,21.0,9,Morning,1,Evening,0,1,0.0
+TXN_1123,CUST_096,31/01/2023 11:26,Clothing,225.3,In-Store,Female,21.0,11,Morning,0,Morning,1,2,0.5
+TXN_0047,CUST_096,2/02/2023 9:34,Home,51.45,In-Store,Female,21.0,9,Morning,0,Morning,2,3,0.666666667
+TXN_1138,CUST_096,25/02/2023 9:29,Home,192.06,In-Store,Female,21.0,9,Morning,1,Morning,3,4,0.75
+TXN_1188,CUST_096,25/02/2023 11:17,Clothing,101.54,In-Store,Female,21.0,11,Morning,1,Morning,4,5,0.8
+TXN_0480,CUST_096,12/03/2023 10:22,Clothing,137.55,In Store,Female,21.0,10,Morning,1,Morning,5,6,0.833333333
+TXN_0352,CUST_096,19/03/2023 7:30,Clothing,15.34,In-Store,Female,21.0,7,Morning,1,Morning,6,7,0.857142857
+TXN_0432,CUST_096,28/04/2023 9:47,Grocery,150.91,In-Store,Female,21.0,9,Morning,0,Morning,7,8,0.875
+TXN_0058,CUST_096,3/05/2023 7:39,Home,218.34,In-Store,Female,21.0,7,Morning,0,Morning,8,9,0.888888889
+TXN_0632,CUST_096,18/05/2023 10:12,Home,162.18,In-Store,Female,21.0,10,Morning,0,Morning,9,10,0.9
+TXN_0384,CUST_096,5/06/2023 11:16,Grocery,117.06,In-Store,Female,21.0,11,Morning,0,Morning,10,11,0.909090909
+TXN_1183,CUST_096,26/06/2023 16:17,Clothing,94.25,In-Store,Female,21.0,16,Afternoon,0,Morning,11,12,0.916666667
+TXN_0782,CUST_097,25/01/2023 11:48,Home,87.87,In-Store,Male,48.0,11,Morning,0,Evening,0,1,0.0
+TXN_0097,CUST_097,1/02/2023 16:52,Clothing,186.51,Online,Male,48.0,16, afternoon,0,Morning,1,2,0.5
+TXN_0088,CUST_097,7/02/2023 10:29,Home,29.89,Online,M,48.0,10,Morning,0,Afternoon,1,3,0.333333333
+TXN_0853,CUST_097,15/04/2023 14:08,Home,79.38,In-Store,Male,48.0,14,Afternoon,1,Morning,2,4,0.5
+TXN_0526,CUST_097,10/05/2023 9:13,Clothing,173.53,Online,Male,,9,Morning,0,Afternoon,2,5,0.4
+TXN_0349,CUST_097,16/05/2023 8:56,Grocery,189.86,Online,Male,48.0,8,Morning,0,Morning,3,6,0.5
+TXN_0076,CUST_097,18/05/2023 20:55,Grocery,59.19,In-Store,Male,48.0,20,Evening,0,Morning,4,7,0.571428571
+TXN_0242,CUST_097,17/06/2023 8:16,Grocery,54.87,In-Store,Male,48.0,8,Morning,1,Evening,4,8,0.5
+TXN_0433,CUST_098,14/04/2023 21:49,Home,114.44,Online,F,24.0,21,Evening,0,Afternoon,0,1,0.0
+TXN_0561,CUST_098,24/05/2023 22:36,Clothing,155.47,Online,Female,24.0,22,Evening,0,Evening,0,2,0.0
+TXN_0123,CUST_098,8/06/2023 15:28,Home,156.18,Online,Female,24.0,15,Afternoon,0,Evening,0,3,0.0
+TXN_0064,CUST_098,9/06/2023 21:19,Electronics,206.08,Online,Female,24.0,21,Evening,0,Afternoon,0,4,0.0
+TXN_0731,CUST_098,14/06/2023 13:22,Electronics,114.11,Online,Female,24.0,13,Afternoon,0,Evening,0,5,0.0
+TXN_0878,CUST_098,17/06/2023 22:01,Grocery,153.99,Online,Female,24.0,22,Evening,1,Afternoon,0,6,0.0
+TXN_0012,CUST_098,25/06/2023 18:29,Grocery,242.7,Online,Female,24.0,18,Evening,1,Evening,0,7,0.0
+TXN_0623,CUST_099,28/01/2023 8:03,Grocery,126.02,In-Store,female,61.0,8,Morning,1,Evening,0,1,0.0
+TXN_0622,CUST_099,5/03/2023 9:22,Electronics,42.01,In-Store,Female,61.0,9,Morning,1,Morning,1,2,0.5
+TXN_1002,CUST_099,5/03/2023 9:41,Grocery,106.74,Online ,Female,61.0,9,Morning,1,Morning,2,3,0.666666667
+TXN_1126,CUST_099,19/03/2023 11:32,Home,95.58,In-Store,Female,61.0,11,Morning,1,Morning,3,4,0.75
+TXN_0925,CUST_099,19/03/2023 11:41,Electronics,96.25,In-Store,Female,61.0,11,Morning,1, morning ,4,5,0.8
+TXN_0107,CUST_099,10/04/2023 11:15,Home,116.68,In-Store,Female,61.0,11,Morning,0,Morning,5,6,0.833333333
+TXN_0729,CUST_099,11/04/2023 9:03,Electronics,235.89,In-Store, Female ,61.0,9,Morning,0,Morning,6,7,0.857142857
+TXN_1080,CUST_099,13/05/2023 8:50,Grocery,84.85,In-Store,Female,61.0,8,Morning,1,Morning,7,8,0.875
+TXN_0912,CUST_099,20/06/2023 18:27,Electronics,13.8,In-Store,Female,61.0,18,Evening,0,Morning,8,9,0.888888889
+TXN_1182,CUST_100,9/02/2023 8:00,Home,28.19,In-Store,Female,60.0,8,Morning,0,Morning,1,1,1.0
+TXN_0880,CUST_100,4/03/2023 8:09,Electronics,94.63,In-Store,Female,60.0,8,Morning,1,Morning,2,2,1.0
+TXN_0461,CUST_100,1/04/2023 14:04,Grocery,73.39,Online ,Female,60.0,14,Afternoon,1,Morning,3,3,1.0
+TXN_0020,CUST_100,12/04/2023 9:03,Clothing,216.8,In-Store, Female ,60.0,9,Morning,0,Afternoon,3,4,0.75
+TXN_0288,CUST_100,24/04/2023 9:01,Grocery,144.46,In-Store,Female,60.0,9,Morning,0,Morning,4,5,0.8
+TXN_0294,CUST_100,5/06/2023 11:35,Electronics,52.46,In-Store,Female,60.0,11,Morning,0,Morning,5,6,0.833333333
+TXN_0273,CUST_100,23/06/2023 11:56,Electronics,14.76,In-Store,Female,60.0,11,Morning,0,Morning,6,7,0.857142857
+TXN_0617,CUST_100,24/06/2023 9:42,Clothing,100.5,In-Store,F,60.0,9,Morning,1, morning ,7,8,0.875
+TXN_0562,CUST_068,7/05/2023 12:19,Home,73.05,In-Store,Female,36.0,12,Afternoon,1,Morning,9,11,0.818181818
+TXN_1037,CUST_007,18/03/2023 15:13,Grocery,69.7,Online,Female,60.0,15,Afternoon,1,Morning,1,3,0.333333333
+TXN_0637,CUST_002,21/05/2023 18:40,Clothing,109.85,Online,Female,30.0,18,Evening,1,Evening,0,10,0.0
+TXN_0079,CUST_006,25/05/2023 21:33,Clothing,164.21,Online,female,73.0,21,Evening,0,Evening,0,10,0.0
+TXN_0307,CUST_077,27/05/2023 10:37,Grocery,179.8,In-Store,Male,65.0,10,Morning,1,Morning,8,9,0.888888889
+TXN_1129,CUST_078,5/04/2023 18:25,Grocery,94.96,Online,Male,52.0,18,Evening,0,Evening,0,9,0.0
+TXN_1123,CUST_096,31/01/2023 11:26,Clothing,225.3,In-Store,Female,21.0,11,Morning,0,Morning,1,2,0.5
+TXN_0530,CUST_006,11/06/2023 17:08,Clothing,166.52,Online,Female,73.0,17,Evening,1,Evening,0,11,0.0
+TXN_0071,CUST_010,4/04/2023 10:33,Clothing,108.49,In-Store,Female,18.0,10,Morning,0,Morning,3,5,0.6
+TXN_0784,CUST_073,6/04/2023 9:27,Clothing,224.89,Online,Male,42.0,9,Morning ,0, morning ,3,8,0.375
+TXN_0509,CUST_029,20/04/2023 7:01,Electronics,201.07,In-Store,Male,99.0,7,Morning,0,Morning,6,7,0.857142857
+TXN_0927,CUST_061,18/03/2023 7:51,Clothing,227.68,Online,Female,72.0,7,Morning,1,Morning,1,3,0.333333333
+TXN_0136,CUST_002,20/01/2023 21:20,Grocery,165.88,Online,Female,30.0,21,Evening,0,Evening,0,3,0.0
+TXN_0598,CUST_008,20/01/2023 23:52,Grocery,192.33,Online,Male,60.0,23,Evening,0,Evening,0,2,0.0
+TXN_0141,CUST_066,12/06/2023 14:00,Electronics,,In Store,Male,28.0,14,Afternoon,0,Evening,11,12,0.916666667
+TXN_1062,CUST_083,7/02/2023 8:13,Home,36.93,In-Store,Male,36.0,8,Morning,0,Morning,3,3,1.0
+TXN_0568,CUST_019,15/04/2023 8:07,Electronics,249.98,Online,Male,53.0,8,Morning,1,Morning,1,2,0.5
+TXN_0757,CUST_065,11/02/2023 20:09,Grocery,221.84,Online,Female,49.0,20,Evening,1,Evening,1,2,0.5

@@ -2,5 +2,4 @@ mda611_env/
 env/
 venv/
 __pycache__/
-outputs/
-*.csv
+.DS_Store
